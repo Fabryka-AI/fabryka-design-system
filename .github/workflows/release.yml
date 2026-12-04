@@ -3,6 +3,7 @@ name: Release
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -25,6 +26,9 @@ jobs:
           registry-url: "https://registry.npmjs.org/"
           scope: "@fabryka-ai"
 
+      - name: Install dependencies
+        run: npm ci
+
       - name: Guard — skip when NPM_TOKEN is not configured
         id: guard
         env:
@@ -39,7 +43,7 @@ jobs:
         if: steps.guard.outputs.publish != 'false'
         uses: changesets/action@v1
         with:
-          publish: npx changesets publish
+          publish: npx changeset publish
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}

@@ -1,15 +1,39 @@
 {
-  "name": "@slayerlabs/ui-design",
+  "name": "@fabryka-ai/design-system",
+  "description": "Fabryka AI design tokens and brand assets",
   "version": "0.1.1",
-  "description": "Fabryka production design system",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Fabryka AI",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fabryka-AI/fabryka-design-system.git"
+  },
+  "homepage": "https://github.com/Fabryka-AI/fabryka-design-system#readme",
+  "bugs": {
+    "url": "https://github.com/Fabryka-AI/fabryka-design-system/issues"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "css-variables",
+    "css-tokens",
+    "brand-assets",
+    "fabryka"
+  ],
   "files": [
     "dist/",
+    "design-system/assets/fabryka-mark*.svg",
+    "design-system/assets/fabryka-lockup*.svg",
     "LICENSE",
-    "NOTICE"
+    "LICENSE.brand",
+    "NOTICE",
+    "README.md"
   ],
   "exports": {
     "./tokens.css": "./dist/tokens.css",
-    "./tokens.scoped.css": "./dist/tokens.scoped.css"
+    "./tokens.scoped.css": "./dist/tokens.scoped.css",
+    "./brand/*": "./design-system/assets/*"
   },
   "scripts": {
     "build": "node \"design-system/scripts/build.cjs\"",
@@ -19,21 +43,8 @@
     "sync:manifest": "node scripts/sync-manifest.mjs",
     "prepack": "node scripts/build-tokens.mjs"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/slayerlabs/ui-design.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "Apache-2.0",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/slayerlabs/ui-design/issues"
-  },
-  "homepage": "https://github.com/slayerlabs/ui-design#readme",
   "devDependencies": {
     "@babel/core": "^8.0.6",
     "@babel/plugin-transform-react-jsx": "^8.0.1"
-  },
-  "private": true
+  }
 }

@@ -1,40 +1,36 @@
-# @slayerlabs/ui-design
+# @fabryka-ai/design-system
 
-The Fabryka design system. This repository describes the identity already published at
-https://fabryka.ai — tokens only, no components and no runtime. The full description of the identity
-is in [`design-system/readme.md`](design-system/readme.md).
+The Fabryka AI design system: production CSS design tokens and the official brand
+asset SVGs behind [fabryka.ai](https://fabryka.ai). Tokens only — no React
+components and no runtime. The full identity description, guidelines, component
+sources and the `fabryka-design` AI skill live in
+[`design-system/`](design-system/readme.md); the brand SVGs in
+[`design-system/assets/`](design-system/assets/README.md).
 
 ## Install
 
-The package is `"private": true` and is not published. A consuming application vendors a tarball:
-
 ```bash
-npm pack                      # produces slayerlabs-ui-design-<version>.tgz
+npm install @fabryka-ai/design-system
 ```
 
-Copy it into the application, point the dependency at the file and record the sha512:
+The package ships CSS custom properties and the brand SVGs:
 
-```json
-"@slayerlabs/ui-design": "file:vendor/slayerlabs-ui-design-0.1.1.tgz"
-```
-
-```bash
-node -e 'const {createHash}=require("node:crypto"),fs=require("node:fs");const b=fs.readFileSync(process.argv[1]);console.log("sha512-"+createHash("sha512").update(b).digest("base64"))' vendor/slayerlabs-ui-design-0.1.1.tgz
-```
+- `@fabryka-ai/design-system/tokens.css` — tokens on `:root` and `[data-theme="carbon"]`
+- `@fabryka-ai/design-system/tokens.scoped.css` — the same tokens scoped under
+  `[data-fabryka-ds]`, for a page that cannot own `:root`. Import one or the
+  other, never both.
+- `@fabryka-ai/design-system/brand/<file>.svg` — the official Fabryka marks and
+  lockups (see [License](#license)).
 
 ## Use
 
 ```css
-@import "@slayerlabs/ui-design/tokens.css";
+@import "@fabryka-ai/design-system/tokens.css";
 ```
 
-`tokens.css` declares on `:root` and on `[data-theme="carbon"]`. `tokens.scoped.css` is the same
-declarations scoped under `[data-fabryka-ds]`, for a page that cannot own `:root`. Import one or the
-other, never both.
-
-Consume semantic roles (`--surface`, `--text-body`, `--text-accent`, `--space-*`, `--size-*`,
-`--weight-*`, `--radius-*`, `--z-*`) rather than the palette. The palette names are compatibility
-aliases.
+Consume semantic roles (`--surface`, `--text-body`, `--text-accent`, `--space-*`,
+`--size-*`, `--weight-*`, `--radius-*`, `--z-*`) rather than the palette. The
+palette names are compatibility aliases.
 
 ## Build and test
 
@@ -42,18 +38,44 @@ aliases.
 npm run build:tokens     # regenerate dist/tokens.css and dist/tokens.scoped.css
 npm run test:tokens      # node:test — build, hygiene and contrast gates
 npm run sync:manifest    # regenerate design-system/_ds_manifest.json and _adherence.oxlintrc.json
+npm run build            # regenerate design-system/_ds_bundle.js after changing component sources
+npm run check            # verify source hashes and load all exported components
 ```
 
-`dist/` is generated and git-ignored. Run `build:tokens` before `npm pack`: `prepack` does it, but a
-consistency check on CI needs the files on disk.
-
-Sources: `design-system/tokens/{colors,spacing,borders,motion,typography,effects,stacking}.css`,
-concatenated in that order. `tokens/base.css` (a reset) and `tokens/fonts.css` (a Google Fonts import)
-are excluded on purpose, and `--font-*`/`--serif`/`--sans`/`--mono` declarations are stripped because a
-consuming application supplies those through `next/font`.
+`dist/` is generated and git-ignored. Run `build:tokens` before `npm pack`; the
+`prepack` script does it, but a consistency check on CI needs the files on disk.
 
 ## Versioning
 
-A patch release fixes a value without renaming a token. A minor release may add tokens, but a rename
-is a breaking change and waits for `0.2.0`. Every consuming application upgrades in its own pull
-request that reads `CHANGELOG.md` first.
+Releases go through [Changesets](https://github.com/changesets/changesets) and are
+published from CI with [npm provenance](https://docs.npmjs.com/generating-provenance-statements).
+While the package is below 1.0: additions are minor bumps, fixes and alias changes
+are patch bumps, and a token removal or rename is a documented breaking change
+released as a minor bump. The changelog must state every token that changed.
+History: the 0.1.x line continues from `@slayerlabs/ui-design` (see CHANGELOG and
+NOTICE); 0.1.2 is the first release under this name and license, with tokens
+identical to 0.1.1.
+
+## License
+
+Two layers, © 2026 Fabryka AI:
+
+- **Code, tokens and scripts:** [PolyForm Noncommercial License 1.0.0](LICENSE) —
+  free to use, change and share for noncommercial purposes. Commercial use
+  requires a separate agreement with Fabryka AI (dual licensing remains open).
+- **Brand asset SVGs** (the factory symbol marks and lockups under
+  `design-system/assets/`): [CC BY-NC 4.0](LICENSE.brand) with attribution.
+
+The Fabryka name, logo, wordmark and factory symbol are the property of Fabryka
+AI; no trademark rights are granted and no endorsement or affiliation may be
+claimed. Details in [NOTICE](NOTICE), which also carries the plain-text
+`Required Notice:` line the license terms reference.
+
+## Contributing
+
+Issues and pull requests are welcome. House rule (mirrors the consuming
+application's standard): a component belongs in the design system only if it
+knows nothing about Fabryka — it imports nothing from an app framework, contains
+no copy, and knows no menu, API, operator data or logo. The application supplies
+translated text and branding. Contributions are accepted under the project's
+licenses above.

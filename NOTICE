@@ -1,8 +1,39 @@
-ui-design — Fabryka AI design tokens and components
-Copyright 2026 the ui-design contributors
+@fabryka-ai/design-system — the Fabryka AI design system
+Copyright (c) 2026 Fabryka AI
 
-This software is licensed under the Apache License, Version 2.0 (see LICENSE).
+Required Notice: Copyright (c) 2026 Fabryka AI. Brand assets: CC BY-NC 4.0.
+
+License split
+-------------
+
+Code and design tokens — everything in this repository and in the npm package except
+the brand asset SVG files named in `LICENSE.brand` — is licensed under the
+PolyForm Noncommercial License 1.0.0 (see `LICENSE`). Use, modification and
+distribution are permitted for noncommercial purposes only; commercial use requires
+a separate agreement with Fabryka AI.
+
+The Fabryka brand asset SVGs — the factory symbol marks in the original, ink and
+paper forms and the ink/paper lockups (`design-system/assets/fabryka-mark*.svg`,
+`design-system/assets/fabryka-lockup*.svg`) — are licensed under CC BY-NC 4.0 with
+attribution (see `LICENSE.brand`).
+
+Trademark reservation
+---------------------
 
 The Fabryka name, the Fabryka logo and wordmark, the factory symbol and every other
-Fabryka brand mark, wherever they appear in this repository, are not licensed under the
-Apache License 2.0 and may not be used without permission.
+Fabryka brand mark, wherever they appear in this repository or package, are the
+property of Fabryka AI. The license grants above cover copyright, not trademark:
+no trademark rights are granted. You may use the marks as stated in the licenses
+above, and may make reasonable and customary use of the Fabryka name in describing
+the origin of this software. No other use of the name or marks is licensed, and
+nothing licenses any claim of endorsement by or affiliation with Fabryka AI.
+
+Relicensing note
+----------------
+
+The 0.1.0 and 0.1.1 packages of this design system were published as
+`@slayerlabs/ui-design` under the Apache License 2.0, with the brand marks already
+excluded from that license by their NOTICE. All rights in that work vest in
+Fabryka AI. This package (`@fabryka-ai/design-system`) supersedes it and starts the
+noncommercial terms above from version 0.1.2. Earlier releases remain archived at
+`github.com/slayerlabs/ui-design` (and its `Fabryka-AI/ui-design` mirror).

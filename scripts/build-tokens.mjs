@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 // base.css is a global reset and fonts.css a Google Fonts @import; neither may leak into consuming pages.
 const SOURCES = ["colors", "spacing", "borders", "motion", "typography", "effects", "stacking"].map((name) =>
-  path.join(root, "Fabryka Design System-2", "tokens", `${name}.css`),
+  path.join(root, "design-system", "tokens", `${name}.css`),
 );
 
 // The app supplies fonts through next/font; a :root font-family declaration would collide with its variables.

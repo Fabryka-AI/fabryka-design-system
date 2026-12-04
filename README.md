@@ -2,7 +2,7 @@
 
 The Fabryka design system. This repository describes the identity already published at
 https://fabryka.ai — tokens only, no components and no runtime. The full description of the identity
-is in [`Fabryka Design System-2/readme.md`](Fabryka%20Design%20System-2/readme.md).
+is in [`design-system/readme.md`](design-system/readme.md).
 
 ## Install
 
@@ -41,13 +41,13 @@ aliases.
 ```bash
 npm run build:tokens     # regenerate dist/tokens.css and dist/tokens.scoped.css
 npm run test:tokens      # node:test — build, hygiene and contrast gates
-npm run sync:manifest    # regenerate Fabryka Design System-2/_ds_manifest.json and _adherence.oxlintrc.json
+npm run sync:manifest    # regenerate design-system/_ds_manifest.json and _adherence.oxlintrc.json
 ```
 
 `dist/` is generated and git-ignored. Run `build:tokens` before `npm pack`: `prepack` does it, but a
 consistency check on CI needs the files on disk.
 
-Sources: `Fabryka Design System-2/tokens/{colors,spacing,borders,motion,typography,effects,stacking}.css`,
+Sources: `design-system/tokens/{colors,spacing,borders,motion,typography,effects,stacking}.css`,
 concatenated in that order. `tokens/base.css` (a reset) and `tokens/fonts.css` (a Google Fonts import)
 are excluded on purpose, and `--font-*`/`--serif`/`--sans`/`--mono` declarations are stripped because a
 consuming application supplies those through `next/font`.

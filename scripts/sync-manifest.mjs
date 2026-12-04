@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ds = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "Fabryka Design System-2");
+const ds = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "design-system");
 const TOKEN_FILES = ["colors", "typography", "spacing", "borders", "motion", "effects", "stacking"];
 const CARBON = '[data-theme="carbon"]';
 const BRAND_FONT_TOKENS = ["--font-display", "--font-text", "--font-mono"];

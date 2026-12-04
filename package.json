@@ -12,8 +12,8 @@
     "./tokens.scoped.css": "./dist/tokens.scoped.css"
   },
   "scripts": {
-    "build": "node \"Fabryka Design System-2/scripts/build.cjs\"",
-    "check": "node \"Fabryka Design System-2/scripts/check.cjs\"",
+    "build": "node \"design-system/scripts/build.cjs\"",
+    "check": "node \"design-system/scripts/check.cjs\"",
     "build:tokens": "node scripts/build-tokens.mjs",
     "test:tokens": "node --test scripts/*.test.mjs",
     "sync:manifest": "node scripts/sync-manifest.mjs",

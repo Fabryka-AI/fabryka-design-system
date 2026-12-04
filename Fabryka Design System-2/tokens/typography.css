@@ -1,0 +1,128 @@
+:root{
+--font-display:"EB Garamond",Georgia,serif;
+--font-text:Inter,Arial,sans-serif;
+--font-mono:"JetBrains Mono",Menlo,monospace;
+
+/* The app's next/font variables lead; the asset stacks serve standalone SVG and PNG files. */
+--family-sans:var(--font-sans), system-ui, sans-serif;
+--family-serif:var(--font-serif), Georgia, serif;
+--family-mono:var(--font-mono), ui-monospace, monospace;
+--family-sans-asset:Inter, system-ui, sans-serif;
+--family-serif-asset:'EB Garamond', Georgia, serif;
+--family-mono-asset:'JetBrains Mono', ui-monospace, monospace;
+
+/* Editorial headlines use natural width and sentence case. */
+--display-stretch:normal;
+--display-weight:500;
+--display-tracking:-0.055em;
+--display-leading:1.04;
+
+/* Type scale (px) — display sizes are deliberately extreme */
+--size-display-1:108px;
+--size-display-2:86px;
+--size-display-3:66px;
+--size-display-4:42px;
+--size-heading:22px;
+--size-body-lg:18px;
+--size-body:16px;
+--size-body-sm:14px;
+--size-mono:13px;
+--size-mono-sm:11.5px;
+--size-label:11px;
+
+--size-page-title:clamp(2.6rem, 6vw, 4.75rem);
+--size-closing:clamp(1.4rem, 2.6vw, 1.9rem);
+--size-statement:clamp(1.1rem, 2vw, 1.35rem);
+--size-card-title:18px;
+--size-step-title:26px;
+--size-subsection-title:34px;
+--size-list-title:24px;
+--size-person-title:23px;
+--size-body-compact:15px;
+--size-meta:var(--size-mono);
+--size-control-sm:12px;
+--size-fine:0.85rem;
+--size-code:0.9em;
+--size-stat:clamp(2.2rem, 4vw, 3rem);
+--size-count:52px;
+--size-stat-label:14px;
+--size-initials:64px;
+--size-lockup:28px;
+--size-lockup-sm:24px;
+--size-figure-lg:26px;
+--size-figure-md:20px;
+--size-figure:10.5px;
+--size-figure-sm:10px;
+
+/* Production home page values (fabryka.ai), the template for every page. */
+--size-hero:clamp(48px,5.1vw,78px);
+--size-hero-lead:18px;
+--leading-hero-lead:var(--leading-lead);
+--size-section:clamp(34px,3.6vw,52px);
+--leading-section:1.13;
+--size-feature-title:clamp(30px,3.5vw,51px);
+--leading-feature-title:1.12;
+--track-section:-0.045em;
+--size-caption:12px;
+--size-hero-caption:14px;
+--track-caption:0.06em;
+--size-ribbon:15px;
+--size-status:12px;
+--leading-lead:1.75;
+--leading-card-title:1.25;
+--leading-list-title:1.3;
+--leading-subsection-title:1.2;
+--track-eyebrow:0.02em;
+--track-kicker:0.07em;
+--track-ribbon:0.045em;
+--track-feature-title:-0.04em;
+--track-card-title:-0.7px;
+--track-list-title:-0.6px;
+--track-subsection-title:-1px;
+
+--leading-body:1.65;
+--leading-mono:1.55;
+--leading-none:1;
+--leading-snug:1.4;
+--leading-label:1.6;
+--leading-compact:1.5;
+--leading-relaxed:1.7;
+--leading-meta:1.8;
+
+--track-label:0.14em;   /* mono/eyebrow labels: wide, all caps */
+--track-mono:var(--track-eyebrow);
+--track-body:0; /* @kind other */
+--track-heading:-0.02em;
+--track-accent:-0.01em;
+--track-lockup:var(--track-heading);
+--track-stat:-2px;
+--underline-offset:3px;
+
+--weight-regular:400;
+--weight-medium:500;
+--weight-semibold:600;
+/* Roles alias the scale, never the reverse: retuning a role must not move every generic weight. */
+--weight-section:var(--weight-medium);
+--weight-feature:var(--weight-semibold);
+--weight-bold:700;
+--weight-black:900;
+}
+
+:root{--font-ui:var(--font-text);--font-research:Geist,system-ui,sans-serif;--serif:var(--font-display);--sans:var(--font-text);--mono:var(--font-mono);--size-nav:16px;--size-nav-mobile:15px;}
+
+/* AA over the template: production's 14px hero caption falls below 4.5:1 between 1601 and 1800px only. */
+@media (max-width: 1800px){
+:root{--size-hero-caption:12px;}
+}
+@media (max-width: 1600px){
+:root{--size-hero-caption:14px;}
+}
+@media (max-width: 1000px){
+:root{--size-hero:60px;}
+}
+@media (max-width: 760px){
+:root{--size-hero:clamp(43px,8.5vw,62px);--size-hero-lead:17px;--size-caption:11px;--size-feature-title:34px;--size-count:44px;--size-stat-label:13px;--size-step-title:25px;--size-person-title:21px;--size-ribbon:12px;}
+}
+@media (max-width: 480px){
+:root{--size-count:42px;--size-person-title:25px;}
+}

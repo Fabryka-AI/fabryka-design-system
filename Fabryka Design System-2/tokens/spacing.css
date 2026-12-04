@@ -1,0 +1,183 @@
+:root{
+/* 4px base, but the system leans on large industrial gutters */
+--space-0:0;
+--space-1:4px;
+--space-2:8px;
+--space-3:12px;
+--space-4:16px;
+--space-5:24px;
+--space-6:32px;
+--space-7:48px;
+--space-8:64px;
+--space-9:96px;
+--space-10:128px;
+--space-11:176px;
+
+--gutter:24px;            /* page gutter, mobile */
+--gutter-lg:56px;         /* page gutter, desktop */
+--measure:66ch;           /* max body measure */
+--page-max:1440px;
+--col-gap:24px;
+--grid-cols:12; /* @kind other */
+
+--section-pad-y:80px;
+--section-heading-gap:55px;
+--feature-pad-y:72px;
+--feature-gap:50px;
+--feature-kicker-inset:11px;
+--feature-title-gap:22px;
+--person-link-gap:14px;
+--portrait-gap:22px;
+--eyebrow-gap:26px;
+--paragraph-gap:18px;
+--actions-gap:12px;
+--actions-offset:30px;
+--feature-actions-offset:25px;
+--card-pad-top:29px;
+--card-title-gap:15px;
+--list-title-gap:10px;
+--output-kind-inset:5px;
+--output-row-pad-y:30px;
+--detail-pad-top:21px;
+--more-link-gap:28px;
+--subsection-gap:58px;
+--subsection-pad-top:36px;
+--subsection-offset:28px;
+--feature-max:1400px;
+--feature-inset:20px;
+--feature-art-max:480px;
+--split-gap:70px;
+--split-pad-y:95px;
+--card-pad-x:30px;
+--col-output-kind:180px;
+--col-output-link:205px;
+--output-gap:30px;
+--stats-row-gap:28px;
+--stats-col-gap:65px;
+--stats-offset:44px;
+--roster-row-gap:42px;
+--roster-col-gap:24px;
+--role-min-h:34px;
+--ribbon-pad-y:25px;
+--ribbon-gap:25px;
+--ribbon-step-gap:24px;
+--links-row-gap:18px;
+--plate-pad:16px;
+--card-pad:20px;
+--control-pad-x:20px;
+--control-pad-y:15px;
+--control-pad-x-compact:13px;
+--control-pad-y-compact:9px;
+--control-pad-x-sm:10px;
+--control-pad-y-sm:7px;
+
+--control-h-sm:28px;
+--control-h:36px;
+--control-h-lg:46px;
+
+--hero-min-h:740px;
+--hero-pad-top:85px;
+--hero-pad-bottom:100px;
+--hero-measure:680px;
+--hero-eyebrow-measure:560px;
+--hero-lead-measure:505px;
+--hero-caption-inset:30px;
+--hero-title-gap:28px;
+--step-title-gap:28px;
+/* Paper title blocks: every page but the home, whose title block is the image band. */
+--title-block-pad-top:24px;
+--title-block-pad-bottom:64px;
+--running-head-gap:24px;
+/* A section heading over its running text: the home's feature title → text distance. */
+--heading-text-gap:22px;
+/* A section heading stacked over its lead: the home's stacked .heading gap (it stacks only at 760px and below). */
+--heading-lead-gap:28px;
+
+/* Sticky banner: defined bar heights, each including its bottom rule. */
+--header-bar-h:85px;
+--section-bar-h:47px;
+
+--measure-prose:42rem;
+--measure-narrow:40rem;
+--measure-wide:48rem;
+--measure-article:56rem;
+--measure-statement:20ch;
+--measure-tagline:30ch;
+--measure-figure:520px;
+--measure-feature:620px;
+--measure-stat-label:155px;
+--measure-panel:640px;
+--viewport-h:100dvh;
+
+--col-min-label:160px;
+--col-min-card:240px;
+--col-min-note:220px;
+--col-min-field:260px;
+--col-min-paper:300px;
+--col-min-detail:420px;
+--col-min-artifact:180px;
+--col-min-swatch:160px;
+--col-min-step:110px;
+--col-min-footer-intro:240px;
+--col-dossier-index:32px;
+--col-programme-number:64px;
+--col-row-head:120px;
+
+--table-min-ablation:440px;
+--table-min-register:560px;
+--table-min-steps:770px;
+--canvas-min-graph:760px;
+
+--icon-swatch:10px;
+--icon-lockup-sm:24px;
+--icon-lockup:28px;
+--icon-step:28px;
+--icon-avatar-preview:56px;
+--icon-signature:72px;
+--icon-mark-preview:96px;
+--icon-poster:240px;
+--icon-asset-preview:320px;
+--stage-h:180px;
+--swatch-h:160px;
+--tile-h:92px;
+--cell-h:22px;
+--bar-thickness:6px;
+--legend-line:16px;
+--marker-size:7px;
+--point-radius:4.5px;
+
+/* SVG user units: research-loop box and atlas node text baselines. */
+--box-code-baseline:22px;
+--box-name-baseline:45px;
+--node-kicker-baseline:28px;
+--node-title-baseline:66px;
+--node-subtitle-baseline:92px;
+--node-status-baseline:131px;
+
+/* Consent panel offsets equal the production panel. */
+--consent-inset:20px;
+--consent-offset:58px;
+--consent-gap:10px;
+
+--skip-offset:100px;
+--sr-only-size:1px;
+}
+
+@media (max-width: 1100px){
+:root{--col-output-kind:140px;}
+}
+@media (max-width: 1000px){
+:root{--split-gap:40px;--card-pad-x:20px;}
+}
+@media (max-width: 900px){
+:root{--header-bar-h:73px;--col-programme-number:40px;}
+}
+@media (max-width: 760px){
+:root{--title-block-pad-bottom:48px;--hero-pad-top:55px;--hero-pad-bottom:65px;--hero-eyebrow-measure:345px;--section-pad-y:55px;--step-title-gap:18px;--feature-pad-y:42px;--feature-gap:28px;--card-pad-top:28px;--output-kind-inset:0;--actions-gap:14px;--section-heading-gap:36px;--split-gap:28px;--split-pad-y:60px;--output-gap:14px;--stats-row-gap:24px;--stats-col-gap:24px;--roster-row-gap:32px;--roster-col-gap:18px;--ribbon-gap:14px;--ribbon-step-gap:10px;}
+}
+@media (max-width: 480px){
+:root{--role-min-h:0;}
+}
+@media (max-width: 450px){
+:root{--consent-offset:56px;}
+}

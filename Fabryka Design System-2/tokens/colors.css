@@ -1,0 +1,172 @@
+:root{
+/* Fabryka production palette: https://fabryka.ai/media. Legacy red/carbon names are compatibility aliases. */
+--paper:#FCFAF6;
+--paper-2:#F3EFE9;
+--paper-3:#E9E2DA;
+--paper-4:#D7D1CA;
+
+--carbon:#1A1512;
+--carbon-2:#1D1916;
+--carbon-3:#49423D;
+--carbon-4:#655D56;
+
+--grey:#A69C93;
+--grey-dark:#766E68;
+--grey-light:var(--paper-4);
+
+--red:#B33B00;
+--red-dark:#963200;
+--red-wash:#F3E3D8;
+
+/* State only. Never decorative. */
+--signal-green:#1E9E4A;
+--signal-amber:#C88A05;
+--signal-grey:#8C8C86;
+
+/* --- Semantic aliases (light / paper surface, the default) --- */
+--surface:var(--paper);
+--surface-raised:var(--paper);
+--surface-sunken:var(--paper-2);
+--surface-card:var(--paper);
+--surface-inverse:var(--carbon);
+--surface-accent:var(--red);
+
+--text-body:var(--carbon);
+--text-secondary:var(--carbon-3);
+--text-heading:var(--carbon);
+--text-muted:var(--grey-dark);
+--text-faint:var(--grey);
+--text-accent:var(--red);
+--text-on-inverse:var(--paper);
+--text-on-accent:var(--paper);
+
+--rule:var(--paper-4);        /* observed production rule colour */
+--rule-soft:rgba(26,21,18,.22);
+--rule-faint:rgba(26,21,18,.11);
+
+--link:var(--red);
+--link-hover:var(--red-dark);
+
+--focus-ring:var(--red);
+
+--status-live:var(--signal-green);
+--status-pass:var(--signal-green);
+--status-fail:var(--red);
+--status-warn:var(--signal-amber);
+--status-idle:var(--signal-grey);
+
+--ink:var(--carbon);
+--ink-2:var(--carbon-3);
+--mute:var(--grey-dark);
+--sota:var(--red);
+/* Grid / plate texture */
+--grid-line:rgba(26,21,18,.08);
+--plate-tint:rgba(26,21,18,.04);
+
+/* Scrims shade imagery under text; alphas and ink follow the production home page. */
+--overlay-ink:#211C18;
+--scrim-strong:color-mix(in srgb,var(--overlay-ink) 91%,transparent);
+--scrim-medium:color-mix(in srgb,var(--overlay-ink) 72%,transparent);
+--scrim-soft:color-mix(in srgb,var(--overlay-ink) 40%,transparent);
+--scrim-faint:color-mix(in srgb,var(--overlay-ink) 3%,transparent);
+--scrim-edge:color-mix(in srgb,var(--overlay-ink) 62%,transparent);
+--surface-translucent:color-mix(in srgb,var(--surface) 97%,transparent);
+--surface-on-image:color-mix(in srgb,var(--overlay-ink) 37.6%,transparent);
+/* Imagery does not change with the theme, so the rule on it does not follow --rule. */
+--rule-on-image:color-mix(in srgb,var(--paper-4) 67%,transparent);
+
+--surface-hero:#514437;
+--surface-footer:var(--carbon-2);
+--surface-inverse-hover:var(--carbon-3);
+--surface-accent-hover:var(--red-dark);
+--text-accent-on-inverse:var(--red-wash);
+--text-accent-on-image:#F0D4C0;
+--text-accent-on-carbon:#F08A68;
+--surface-placeholder:#E3DED3;
+--surface-feature:#F3EEE4;
+--text-status:#69675D;
+--text-footer:var(--paper-4);
+--rule-strong:var(--carbon);
+--rule-control:var(--grey-dark);
+--rule-accent:var(--red);
+--rule-accent-hover:var(--red-dark);
+--rule-on-inverse:color-mix(in srgb, var(--paper) 16%, transparent);
+--focus-ring-inverse:var(--paper);
+--swatch-steel:var(--grey-dark);
+
+--figure-ink:var(--carbon);
+--figure-ink-soft:var(--carbon-3);
+--figure-ink-muted:var(--carbon-4);
+--figure-line-muted:var(--grey-dark);
+--figure-faint:var(--grey);
+--figure-paper:var(--paper);
+--figure-tint:var(--paper-2);
+--figure-fill:var(--paper-3);
+--figure-accent:var(--red);
+--figure-accent-strong:var(--red-dark);
+
+/* Categorical series in research figures; no palette colour carries these roles. */
+--data-blue:#3D5D91;
+--data-green:#385440;
+--data-sage:#B7C2B0;
+--data-sage-wash:#E7EBDF;
+
+/* Official mark colours, assets/fabryka-mark.svg. */
+--brand-mark-ground:#132126;
+--brand-mark-accent:#E85A28;
+--brand-mark-paper:#FBF8F2;
+}
+
+/* Inverse scope: carbon sections, machine panels, terminal blocks */
+[data-theme="carbon"]{
+--surface:var(--carbon);
+--surface-raised:var(--carbon-2);
+--surface-sunken:#0B0B0B;
+--surface-card:var(--carbon-2);
+--surface-inverse:var(--paper);
+--surface-translucent:color-mix(in srgb,var(--surface) 97%,transparent);
+
+--text-body:var(--paper);
+--text-secondary:var(--paper-3);
+--text-heading:var(--paper);
+--text-muted:var(--grey);
+--text-faint:var(--grey-dark);
+--text-accent:var(--text-accent-on-carbon);
+--text-on-inverse:var(--carbon);
+
+--rule:rgba(252,250,246,.9);
+--rule-soft:rgba(252,250,246,.28);
+--rule-faint:rgba(252,250,246,.14);
+
+--grid-line:rgba(252,250,246,.09);
+--plate-tint:rgba(252,250,246,.04);
+--link:#FF6A52;
+--link-hover:#FF8B77;
+/* AA: --red falls to 2.94:1 on --surface-card in this scope; the dark-band accent gives 7.10:1. */
+--focus-ring:var(--text-accent-on-carbon);
+
+--surface-inverse-hover:var(--paper-3);
+--text-accent-on-inverse:var(--red);
+--rule-strong:var(--paper);
+--rule-control:var(--grey);
+--rule-on-inverse:color-mix(in srgb, var(--carbon) 16%, transparent);
+--focus-ring-inverse:var(--carbon);
+
+--figure-ink:var(--paper);
+--figure-ink-soft:var(--paper-3);
+--figure-ink-muted:var(--grey);
+--figure-line-muted:var(--grey);
+--figure-faint:var(--grey-dark);
+--figure-paper:var(--carbon);
+--figure-tint:var(--carbon-2);
+--figure-fill:var(--carbon-3);
+--figure-accent-strong:var(--red);
+}
+
+@media (max-width: 1000px){
+:root{--scrim-strong:color-mix(in srgb,var(--overlay-ink) 85%,transparent);--scrim-medium:color-mix(in srgb,var(--overlay-ink) 70%,transparent);--scrim-soft:color-mix(in srgb,var(--overlay-ink) 55%,transparent);}
+}
+/* AA over the template: production's eyebrow tint falls below 4.5:1 on the narrow hero image. */
+@media (max-width: 760px){
+:root{--text-accent-on-image:var(--paper);}
+}

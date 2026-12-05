@@ -4,10 +4,12 @@ import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { SHIPPED } from "./build-components.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const pkg = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8"));
 
+const COMPONENT_FILES = ["dist/components.css", ...SHIPPED.map(([, name]) => `dist/components/${name}.mjs`), ...SHIPPED.map(([, name]) => `dist/components/${name}.d.ts`)];
 const EXPECTED_FILES = new Set([
   "package.json",
   "README.md",
@@ -23,6 +25,7 @@ const EXPECTED_FILES = new Set([
   "design-system/assets/fabryka-mark-paper.svg",
   "design-system/assets/fabryka-lockup-ink.svg",
   "design-system/assets/fabryka-lockup-paper.svg",
+  ...COMPONENT_FILES,
 ]);
 
 function packedFiles() {

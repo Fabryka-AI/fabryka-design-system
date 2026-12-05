@@ -1,0 +1,136 @@
+/* Square button. No radius, no gradient, no soft shadow. Styling lives in this file. */
+.sl-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  height: var(--control-h);
+  padding: 0 var(--control-pad-x);
+  font-family: var(--family-sans);
+  font-size: var(--size-control-sm);
+  font-weight: var(--weight-medium);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-0);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: var(--transition-control);
+}
+
+.sl-button--md {
+  height: var(--control-h);
+  padding: 0 var(--control-pad-x);
+  gap: var(--space-2);
+}
+
+.sl-button--sm {
+  height: var(--control-h-sm);
+  padding: 0 var(--control-pad-x-sm);
+  gap: var(--space-1);
+}
+
+.sl-button--lg {
+  height: var(--control-h-lg);
+  padding: 0 var(--control-pad-x);
+  gap: var(--space-3);
+}
+
+.sl-button--block {
+  display: flex;
+  width: 100%;
+}
+
+/* Variants: primary = carbon, accent = furnace red, solid = carbon, secondary = hairline, ghost = bare. */
+.sl-button--primary {
+  background: var(--carbon);
+  color: var(--paper);
+  border-color: var(--carbon);
+}
+
+.sl-button--accent {
+  background: var(--red);
+  color: var(--paper);
+  border-color: var(--red);
+}
+
+.sl-button--solid {
+  background: var(--carbon);
+  color: var(--paper);
+  border-color: var(--carbon);
+}
+
+.sl-button--secondary {
+  background: transparent;
+  color: var(--text-body);
+  border-color: var(--rule);
+}
+
+.sl-button--ghost {
+  background: transparent;
+  color: var(--text-body);
+  border-color: transparent;
+}
+
+/* Hover and active only on enabled controls. */
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--primary:hover {
+  background: var(--carbon-3);
+  border-color: var(--carbon-3);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--accent:hover {
+  background: var(--red-dark);
+  border-color: var(--red-dark);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--solid:hover {
+  background: var(--carbon-3);
+  border-color: var(--carbon-3);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--secondary:hover {
+  background: var(--carbon);
+  color: var(--surface);
+  border-color: var(--carbon);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--ghost:hover {
+  color: var(--red);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--primary:active {
+  transform: translateY(1px);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--accent:active {
+  transform: translateY(1px);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--solid:active {
+  transform: translateY(1px);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--secondary:active {
+  transform: translateY(1px);
+}
+
+.sl-button:not([disabled]):not([aria-disabled="true"]).sl-button--ghost:active {
+  transform: translateY(1px);
+}
+
+/* Disabled: faint, not-allowed, no hover change. */
+.sl-button[disabled],
+.sl-button[aria-disabled="true"] {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.sl-button:focus-visible {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.sl-button__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

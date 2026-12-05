@@ -1,144 +1,50 @@
-/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"421ad699e385","components/core/Card.jsx":"9f74bba6f101","components/core/IconButton.jsx":"535adc7f5524","components/core/StatusBadge.jsx":"16aa56635fe7","components/core/Tag.jsx":"1a036cba0e63","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"ebb0606d8bed","components/forms/Input.jsx":"9781ca8e48c5","components/forms/Radio.jsx":"474b1c56a2f1","components/forms/Select.jsx":"73bc029e5b50","components/forms/Switch.jsx":"92a8f077fdb6","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"257b8001a30c","components/navigation/Tabs.jsx":"79897284c8c1","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"ca41ac925373","components/core/Card.jsx":"9f74bba6f101","components/core/IconButton.jsx":"535adc7f5524","components/core/StatusBadge.jsx":"16aa56635fe7","components/core/Tag.jsx":"1a036cba0e63","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"ebb0606d8bed","components/forms/Input.jsx":"9781ca8e48c5","components/forms/Radio.jsx":"474b1c56a2f1","components/forms/Select.jsx":"73bc029e5b50","components/forms/Switch.jsx":"92a8f077fdb6","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"257b8001a30c","components/navigation/Tabs.jsx":"79897284c8c1","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
 (()=>{const __ds_ns=(window.FabrykaDesignSystem_ec938d=window.FabrykaDesignSystem_ec938d||{});const __ds_scope={};__ds_ns.__errors=[];
 // components/core/Button.jsx
 try { (() => {
-const SIZES = {
-  sm: {
-    h: "var(--control-h-sm)",
-    px: 10,
-    fs: 11,
-    gap: 6
-  },
-  md: {
-    h: "var(--control-h)",
-    px: 16,
-    fs: 12,
-    gap: 8
-  },
-  lg: {
-    h: "var(--control-h-lg)",
-    px: 22,
-    fs: 13,
-    gap: 10
-  }
-};
+const VARIANTS = ["primary", "accent", "solid", "secondary", "ghost"];
+const SIZES = ["sm", "md", "lg"];
 
-/* Square, mono-labelled, uppercase. No radius, no gradient, no soft shadow. */
+/* Square button. No radius, no gradient, no soft shadow. Styling lives in Button.css. */
 function Button({
   variant = "primary",
   size = "md",
   disabled,
   block,
   href,
+  as,
+  className,
   children,
   iconLeft,
   iconRight,
   style,
   ...rest
 }) {
-  const s = SIZES[size] || SIZES.md;
-  const base = {
-    display: block ? "flex" : "inline-flex",
-    width: block ? "100%" : undefined,
-    alignItems: "center",
-    justifyContent: "center",
-    gap: s.gap,
-    height: s.h,
-    padding: `0 ${s.px}px`,
-    fontFamily: "var(--font-text)",
-    fontSize: s.fs,
-    fontWeight: 500,
-    letterSpacing: "normal",
-    textTransform: "none",
-    borderRadius: 0,
-    border: "1px solid var(--rule)",
-    cursor: disabled ? "not-allowed" : "pointer",
-    textDecoration: "none",
-    transition: "var(--transition-control)",
-    opacity: disabled ? 0.38 : 1,
-    whiteSpace: "nowrap"
-  };
-  const variants = {
-    primary: {
-      background: "var(--carbon)",
-      color: "var(--paper)",
-      borderColor: "var(--carbon)"
-    },
-    accent: {
-      background: "var(--red)",
-      color: "var(--paper)",
-      borderColor: "var(--red)"
-    },
-    solid: {
-      background: "var(--carbon)",
-      color: "var(--paper)",
-      borderColor: "var(--carbon)"
-    },
-    secondary: {
-      background: "transparent",
-      color: "var(--text-body)",
-      borderColor: "var(--rule)"
-    },
-    ghost: {
-      background: "transparent",
-      color: "var(--text-body)",
-      borderColor: "transparent"
-    }
-  };
-  const hover = {
-    primary: {
-      background: "var(--carbon-3)",
-      borderColor: "var(--carbon-3)"
-    },
-    accent: {
-      background: "var(--red-dark)",
-      borderColor: "var(--red-dark)"
-    },
-    solid: {
-      background: "var(--carbon-3)",
-      borderColor: "var(--carbon-3)"
-    },
-    secondary: {
-      background: "var(--carbon)",
-      color: "var(--surface)",
-      borderColor: "var(--carbon)"
-    },
-    ghost: {
-      color: "var(--red)"
-    }
-  };
-  const [over, setOver] = React.useState(false);
-  const [down, setDown] = React.useState(false);
-  const st = {
-    ...base,
-    ...variants[variant],
-    ...(over && !disabled ? hover[variant] : null),
-    ...(down && !disabled ? {
-      transform: "translateY(1px)"
-    } : null),
-    ...style
-  };
-  const handlers = {
-    onMouseEnter: () => setOver(true),
-    onMouseLeave: () => {
-      setOver(false);
-      setDown(false);
-    },
-    onMouseDown: () => setDown(true),
-    onMouseUp: () => setDown(false)
-  };
-  const inner = /*#__PURE__*/React.createElement(React.Fragment, null, iconLeft, children, iconRight);
-  if (href && !disabled) return /*#__PURE__*/React.createElement("a", {
+  const Tag = as ?? (href ? "a" : "button");
+  const v = VARIANTS.includes(variant) ? variant : "primary";
+  const s = SIZES.includes(size) ? size : "md";
+  const classes = ["sl-button", `sl-button--${v}`, `sl-button--${s}`];
+  if (block) classes.push("sl-button--block");
+  if (className) classes.push(className);
+  const iconLeftNode = iconLeft !== undefined ? /*#__PURE__*/React.createElement("span", {
+    className: "sl-button__icon"
+  }, iconLeft) : null;
+  const iconRightNode = iconRight !== undefined ? /*#__PURE__*/React.createElement("span", {
+    className: "sl-button__icon"
+  }, iconRight) : null;
+  const inner = /*#__PURE__*/React.createElement(React.Fragment, null, iconLeftNode, children, iconRightNode);
+  if (Tag === "button") {
+    return /*#__PURE__*/React.createElement("button", {
+      className: classes.join(" "),
+      type: "button",
+      disabled: disabled,
+      ...rest
+    }, inner);
+  }
+  return /*#__PURE__*/React.createElement(Tag, {
+    className: classes.join(" "),
     href: href,
-    style: st,
-    ...handlers,
-    ...rest
-  }, inner);
-  return /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    disabled: disabled,
-    style: st,
-    ...handlers,
+    "aria-disabled": disabled ? "true" : undefined,
     ...rest
   }, inner);
 }

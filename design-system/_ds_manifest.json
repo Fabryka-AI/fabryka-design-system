@@ -3173,6 +3173,12 @@
       "definedIn": "tokens/effects.css"
     },
     {
+      "name": "--opacity-disabled",
+      "value": "0.38",
+      "kind": "other",
+      "definedIn": "tokens/effects.css"
+    },
+    {
       "name": "--hero-crop-x",
       "value": "60%",
       "kind": "other",

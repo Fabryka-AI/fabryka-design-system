@@ -24,6 +24,7 @@ test("components.css uses tokens only and loads nothing", () => {
   const px = [...css.matchAll(/(-?\d*\.?\d+)px/g)].map((m) => m[1]).filter((v) => !["0", "1", "-1"].includes(v));
   assert.deepEqual(px, [], "literal px value");
   assert.doesNotMatch(css, /url\(|@import|expression\(|!important|var\(--[a-z0-9-]+\s*,/);
+  assert.match(css, /\.sl-button\[disabled\][^{]*\{[^}]*opacity:\s*var\(--opacity-disabled\)/);
 });
 
 test("shipped components render no style attribute and no style element", async () => {

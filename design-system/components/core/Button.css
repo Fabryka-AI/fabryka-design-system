@@ -120,7 +120,7 @@
 /* Disabled: faint, not-allowed, no hover change. */
 .sl-button[disabled],
 .sl-button[aria-disabled="true"] {
-  opacity: 0.38;
+  opacity: var(--opacity-disabled);
   cursor: not-allowed;
 }
 

@@ -929,6 +929,24 @@
       "definedIn": "tokens/colors.css"
     },
     {
+      "name": "--surface-discord",
+      "value": "#5865F2",
+      "kind": "color",
+      "definedIn": "tokens/colors.css"
+    },
+    {
+      "name": "--surface-discord-hover",
+      "value": "#4752C4",
+      "kind": "color",
+      "definedIn": "tokens/colors.css"
+    },
+    {
+      "name": "--text-on-discord",
+      "value": "#FFFFFF",
+      "kind": "color",
+      "definedIn": "tokens/colors.css"
+    },
+    {
       "name": "--surface",
       "value": "var(--carbon)",
       "kind": "color",

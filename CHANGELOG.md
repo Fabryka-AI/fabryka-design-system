@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.2 — 2026-12-04
+
+First release under the `@fabryka-ai/design-system` scope and the PolyForm Noncommercial license
+(see LICENSE and NOTICE). Every `@slayerlabs/ui-design` 0.1.1 token keeps its unchanged value;
+three colour tokens are added. No token was renamed or removed.
+
+### Added
+
+- `--surface-discord` (`#5865F2`, Discord Blurple), `--surface-discord-hover` (`#4752C4`) and
+  `--text-on-discord` (`#FFFFFF`) for links to Discord only. White text gives 4.61:1 on the surface
+  and 6.42:1 on the hover surface.
+
 ## 0.1.1 — 2026-11-02
 
 Patch release. No token was renamed, removed or added. Every `:root` value is unchanged. In the

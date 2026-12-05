@@ -115,6 +115,11 @@
 --brand-mark-ground:#132126;
 --brand-mark-accent:#E85A28;
 --brand-mark-paper:#FBF8F2;
+
+/* Third-party brand colour, only for links to that service. Discord Blurple and its hover, https://discord.com/branding. */
+--surface-discord:#5865F2;
+--surface-discord-hover:#4752C4;
+--text-on-discord:#FFFFFF;
 }
 
 /* Inverse scope: carbon sections, machine panels, terminal blocks */

@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
 import { SCOPE, buildTokens, scopeTokens } from "./build-tokens.mjs";
-import { CARBON, DS, ROOT, contrast, declarations, resolveCarbon, sourceTokens } from "./tokens.mjs";
+import { CARBON, DS, ROOT, contrast, declarations, resolveCarbon, resolveToken, sourceTokens } from "./tokens.mjs";
 
 test("scopes every :root block", () => {
   assert.equal(scopeTokens(":root{--a:1}\n:root {--b:2}", "[x]"), "[x]{--a:1}\n[x]{--b:2}");
@@ -208,6 +208,9 @@ const NEW_TOKENS = [
   ["--brand-mark-accent", "#E85A28"],
   ["--brand-mark-ground", "#132126"],
   ["--brand-mark-paper", "#FBF8F2"],
+  ["--surface-discord", "#5865F2"],
+  ["--surface-discord-hover", "#4752C4"],
+  ["--text-on-discord", "#FFFFFF"],
   ["--canvas-min-graph", "760px"],
   ["--cell-h", "22px"],
   ["--col-dossier-index", "32px"],
@@ -500,6 +503,13 @@ test("accent text in the carbon scope passes AA on every carbon surface", () => 
   for (const surface of ["--surface", "--surface-raised", "--surface-sunken", "--surface-card"]) {
     const ratio = contrast(resolve("--text-accent"), resolve(surface));
     assert.ok(ratio >= 4.5, `--text-accent on ${surface}: ${ratio.toFixed(2)}:1`);
+  }
+});
+
+test("text on the Discord surfaces passes AA", () => {
+  for (const surface of ["--surface-discord", "--surface-discord-hover"]) {
+    const ratio = contrast(resolveToken("--text-on-discord"), resolveToken(surface));
+    assert.ok(ratio >= 4.5, `--text-on-discord on ${surface}: ${ratio.toFixed(2)}:1`);
   }
 });
 

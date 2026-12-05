@@ -5,6 +5,9 @@
   "license": "PolyForm-Noncommercial-1.0.0",
   "author": "Fabryka AI",
   "type": "commonjs",
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Fabryka-AI/fabryka-design-system.git"

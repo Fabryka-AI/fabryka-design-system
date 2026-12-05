@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+### Patch Changes
+
+- 67ec789: First release under the @fabryka-ai scope and the PolyForm Noncommercial license. Existing tokens are content-identical to @slayerlabs/ui-design 0.1.1 (verified byte-for-byte at the seed); adds the three Discord colour tokens ported from ui-design's feat/discord-brand-colour branch.
+
 ## 0.1.2 — 2026-12-04
 
 First release under the `@fabryka-ai/design-system` scope and the PolyForm Noncommercial license

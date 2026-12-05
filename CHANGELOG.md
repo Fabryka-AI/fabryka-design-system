@@ -1,3 +1,8 @@
+## 0.1.3 — 2026-12-05
+
+Pipeline release: first version published by CI over npm trusted publishing (OIDC). No token changes;
+the shipped tokens are identical to 0.1.2.
+
 # Changelog
 
 ## 0.1.2
@@ -11,6 +16,10 @@
 First release under the `@fabryka-ai/design-system` scope and the PolyForm Noncommercial license
 (see LICENSE and NOTICE). Every `@slayerlabs/ui-design` 0.1.1 token keeps its unchanged value;
 three colour tokens are added. No token was renamed or removed.
+
+### Patch Changes
+
+- 67ec789: First release under the @fabryka-ai scope and the PolyForm Noncommercial license. Existing tokens are content-identical to @slayerlabs/ui-design 0.1.1 (verified byte-for-byte at the seed); adds the three Discord colour tokens ported from ui-design's `feat/discord-brand-colour` branch.
 
 ### Added
 

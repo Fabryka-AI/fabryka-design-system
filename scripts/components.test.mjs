@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createElement as h } from "react";
@@ -8,6 +8,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { SHIPPED } from "./build-components.mjs";
 
 const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "dist");
+const root = path.resolve(dist, "..");
 const css = readFileSync(path.join(dist, "components.css"), "utf8");
 const tokenNames = new Set([...readFileSync(path.join(dist, "tokens.css"), "utf8").matchAll(/(--[a-z0-9-]+)\s*:/g)].map((m) => m[1]));
 const load = async (name) => (await import(path.join(dist, "components", `${name}.mjs`)))[name];
@@ -189,4 +190,20 @@ test("Checkbox, Radio and Switch render native inputs with their state", async (
   assert.match(css, /\.sl-switch__input:focus-visible/);
   assert.match(css, /\.sl-checkbox__input:focus-visible/);
   assert.match(css, /\.sl-radio__input:focus-visible/);
+});
+
+test("exactly the twelve core, forms and navigation components ship", () => {
+  assert.deepEqual(SHIPPED.map(([, name]) => name), ["Button", "IconButton", "Card", "Tag", "StatusBadge", "Input", "Select", "Checkbox", "Radio", "Switch", "Tabs", "SectionMarker"]);
+  assert.deepEqual(Object.keys(SAMPLES).sort(), SHIPPED.map(([, name]) => name).sort());
+});
+
+test("every shipped component resolves through the package exports map", () => {
+  const pkg = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8"));
+  assert.equal(pkg.exports["./components.css"], "./dist/components.css");
+  assert.deepEqual(pkg.exports["./components/*"], { types: "./dist/components/*.d.ts", default: "./dist/components/*.mjs" });
+  for (const [, name] of SHIPPED) {
+    assert.ok(existsSync(path.join(dist, "components", `${name}.d.ts`)), name);
+    assert.ok(existsSync(path.join(dist, "components", `${name}.mjs`)), name);
+  }
+  assert.deepEqual(pkg.peerDependencies, { react: ">=18" });
 });

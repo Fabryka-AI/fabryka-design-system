@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"ca41ac925373","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"6bf3ae0b2ab7","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"9dc7adf07d2a","components/forms/Input.jsx":"5c4285f7071c","components/forms/Radio.jsx":"bf3e1e5ac9ef","components/forms/Select.jsx":"d3038805a9ef","components/forms/Switch.jsx":"0ecc62a7aa9e","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"257b8001a30c","components/navigation/Tabs.jsx":"79897284c8c1","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"ca41ac925373","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"6bf3ae0b2ab7","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"9dc7adf07d2a","components/forms/Input.jsx":"5c4285f7071c","components/forms/Radio.jsx":"bf3e1e5ac9ef","components/forms/Select.jsx":"d3038805a9ef","components/forms/Switch.jsx":"0ecc62a7aa9e","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"2dd355299d73","components/navigation/Tabs.jsx":"789a787c13b2","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
 (()=>{const __ds_ns=(window.FabrykaDesignSystem_ec938d=window.FabrykaDesignSystem_ec938d||{});const __ds_scope={};__ds_ns.__errors=[];
 // components/core/Button.jsx
 try { (() => {
@@ -1174,67 +1174,35 @@ function SectionMarker({
   title,
   meta,
   rule = "heavy",
+  className,
   style,
   ...rest
 }) {
+  const r = rule === "hair" ? "hair" : "heavy";
+  const classes = ["sl-section-marker", `sl-section-marker--${r}`];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 10,
-      ...style
-    },
+    className: classes.join(" "),
     ...rest
   }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      borderTop: rule === "heavy" ? "var(--border-heavy) solid var(--rule)" : "1px solid var(--rule)"
-    }
+    className: "sl-section-marker__rule"
   }), /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "baseline",
-      justifyContent: "space-between",
-      gap: 24,
-      flexWrap: "wrap"
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "baseline",
-      gap: 16
-    }
+    className: "sl-section-marker__head"
   }, number && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 12,
-      letterSpacing: "var(--track-label)",
-      color: "var(--red)"
-    }
+    className: "sl-section-marker__number"
   }, "§", number), /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-display)",
-      fontWeight: 800,
-      fontStretch: "68%",
-      textTransform: "uppercase",
-      letterSpacing: "-0.01em",
-      lineHeight: 0.9,
-      fontSize: 34
-    }
+    className: "sl-section-marker__title"
   }, title)), meta && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      color: "var(--text-muted)"
-    }
-  }, meta)));
+    className: "sl-section-marker__meta"
+  }, meta));
 }
 __ds_scope.SectionMarker=SectionMarker;__ds_ns.SectionMarker=SectionMarker;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/navigation/SectionMarker.jsx",error:String(e.message||e)});}
 
 // components/navigation/Tabs.jsx
 try { (() => {
+"use client";
+
 /* Numbered tabs — 01 / 02 / 03. Active tab is carbon-underlined, mono caps. */
 function Tabs({
   tabs = [],
@@ -1242,55 +1210,40 @@ function Tabs({
   defaultValue,
   onChange,
   numbered = true,
+  className,
   style,
   ...rest
 }) {
   const first = typeof tabs[0] === "string" ? tabs[0] : tabs[0] && tabs[0].value;
   const [inner, setInner] = React.useState(defaultValue || first);
   const sel = value === undefined ? inner : value;
+  const classes = ["sl-tabs"];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      borderBottom: "1px solid var(--rule)",
-      gap: 0,
-      ...style
-    },
-    ...rest
+    className: classes.join(" "),
+    ...rest,
+    role: "tablist"
   }, tabs.map((t, i) => {
     const v = typeof t === "string" ? t : t.value;
     const l = typeof t === "string" ? t : t.label;
     const on = sel === v;
+    const tabClasses = ["sl-tab"];
+    if (on) tabClasses.push("sl-tab--active");
     return /*#__PURE__*/React.createElement("button", {
       key: v,
+      role: "tab",
+      "aria-selected": on,
+      className: tabClasses.join(" "),
       type: "button",
       onClick: () => {
         if (value === undefined) setInner(v);
         onChange && onChange(v);
-      },
-      style: {
-        appearance: "none",
-        border: 0,
-        borderBottom: on ? "3px solid var(--red)" : "3px solid transparent",
-        background: "transparent",
-        cursor: "pointer",
-        padding: "8px 16px 7px",
-        marginBottom: -1,
-        display: "inline-flex",
-        alignItems: "baseline",
-        gap: 8,
-        fontFamily: "var(--font-text)",
-        fontSize: 16,
-        letterSpacing: "normal",
-        textTransform: "none",
-        color: on ? "var(--text-body)" : "var(--text-muted)",
-        transition: "var(--transition-control)"
       }
     }, numbered && /*#__PURE__*/React.createElement("span", {
-      style: {
-        fontSize: 10,
-        color: on ? "var(--red)" : "var(--text-faint)"
-      }
-    }, String(i + 1).padStart(2, "0")), /*#__PURE__*/React.createElement("span", null, l));
+      className: "sl-tab__number"
+    }, String(i + 1).padStart(2, "0")), /*#__PURE__*/React.createElement("span", {
+      className: "sl-tab__label"
+    }, l));
   }));
 }
 __ds_scope.Tabs=Tabs;__ds_ns.Tabs=Tabs;

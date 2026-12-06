@@ -1,0 +1,45 @@
+/* Numbered tab rail with a red active underline. Styling lives in this file. */
+.sl-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--rule);
+}
+
+.sl-tab {
+  appearance: none;
+  border: 0;
+  border-bottom: var(--border-heavy) solid transparent;
+  background: transparent;
+  cursor: pointer;
+  padding: var(--space-2) var(--space-4);
+  margin-bottom: -1px;
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  font-family: var(--family-sans);
+  font-size: var(--size-body);
+  color: var(--text-muted);
+  transition: var(--transition-control);
+}
+
+.sl-tab--active {
+  border-bottom-color: var(--red);
+  color: var(--text-body);
+}
+
+.sl-tab:focus-visible {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.sl-tab__number {
+  font-size: var(--size-figure-sm);
+  color: var(--text-faint);
+}
+
+.sl-tab--active .sl-tab__number {
+  color: var(--red);
+}
+
+.sl-tab__label {
+  white-space: nowrap;
+}

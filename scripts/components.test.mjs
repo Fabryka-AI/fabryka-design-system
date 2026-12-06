@@ -25,6 +25,8 @@ const SAMPLES = {
   Checkbox: [{ label: "Stream", defaultChecked: true, hint: "SSE" }, { label: "Off", disabled: true }],
   Radio: [{ name: "quant", options: [{ value: "fp8", label: "FP8" }, "awq"], defaultValue: "awq" }],
   Switch: [{ label: "Autosave", defaultChecked: true }, { checked: false, onChange: () => {} }],
+  Tabs: [{ tabs: ["Production", { value: "lab", label: "Laboratory" }], defaultValue: "lab" }, { tabs: ["A"], value: "A", numbered: false }],
+  SectionMarker: [{ title: "Measurement" }, { number: "02", title: "Production", meta: "Warsaw", rule: "hair", className: "spine" }],
 };
 
 test("components.css uses tokens only and loads nothing", () => {
@@ -153,6 +155,25 @@ test("Select: native select with caller options and a CSS chevron", async () => 
   assert.match(html, /^<label class="sl-field sl-field--md" for="([^"]+)">/);
   assert.match(html, /<select class="sl-field__input"[^>]*><option value="agents">agents<\/option><option value="chat"[^>]*>Chat<\/option><\/select><span class="sl-field__chevron" aria-hidden="true"><\/span>/);
   assert.doesNotMatch(html, /▾/);
+});
+
+test("Tabs: tablist semantics, active class, client directive", async () => {
+  const Tabs = await load("Tabs");
+  const html = render(Tabs, { tabs: ["Production", { value: "lab", label: "Laboratory" }], defaultValue: "lab" });
+  assert.match(html, /^<div class="sl-tabs" role="tablist">/);
+  assert.match(html, /<button[^>]*role="tab"[^>]*aria-selected="true"[^>]*class="sl-tab sl-tab--active"/);
+  assert.match(html, /<span class="sl-tab__number">02<\/span><span class="sl-tab__label">Laboratory<\/span>/);
+  assert.doesNotMatch(render(Tabs, { tabs: ["A"], value: "A", numbered: false }), /sl-tab__number/);
+  const source = readFileSync(path.join(dist, "components", "Tabs.mjs"), "utf8");
+  assert.match(source, /^["']use client["'];/);
+});
+
+test("SectionMarker: rule variant and caller className", async () => {
+  const SectionMarker = await load("SectionMarker");
+  const html = render(SectionMarker, { number: "02", title: "Production", meta: "Warsaw", rule: "hair", className: "spine" });
+  assert.match(html, /^<div class="sl-section-marker sl-section-marker--hair spine"><div class="sl-section-marker__rule"><\/div><div class="sl-section-marker__head"><span class="sl-section-marker__number">§02<\/span><span class="sl-section-marker__title">Production<\/span><\/div><span class="sl-section-marker__meta">Warsaw<\/span><\/div>$/);
+  assert.match(render(SectionMarker, { title: "X", rule: "nope" }), /sl-section-marker--heavy/);
+  assert.match(css, /\.sl-tab:focus-visible/);
 });
 
 test("Checkbox, Radio and Switch render native inputs with their state", async () => {

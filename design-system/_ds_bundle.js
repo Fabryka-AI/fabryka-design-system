@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"ca41ac925373","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"6bf3ae0b2ab7","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"ebb0606d8bed","components/forms/Input.jsx":"9781ca8e48c5","components/forms/Radio.jsx":"474b1c56a2f1","components/forms/Select.jsx":"73bc029e5b50","components/forms/Switch.jsx":"92a8f077fdb6","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"257b8001a30c","components/navigation/Tabs.jsx":"79897284c8c1","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"ca41ac925373","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"6bf3ae0b2ab7","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"9dc7adf07d2a","components/forms/Input.jsx":"5c4285f7071c","components/forms/Radio.jsx":"bf3e1e5ac9ef","components/forms/Select.jsx":"d3038805a9ef","components/forms/Switch.jsx":"0ecc62a7aa9e","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"257b8001a30c","components/navigation/Tabs.jsx":"79897284c8c1","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
 (()=>{const __ds_ns=(window.FabrykaDesignSystem_ec938d=window.FabrykaDesignSystem_ec938d||{});const __ds_scope={};__ds_ns.__errors=[];
 // components/core/Button.jsx
 try { (() => {
@@ -840,79 +840,42 @@ __ds_scope.Tooltip=Tooltip;__ds_ns.Tooltip=Tooltip;
 
 // components/forms/Checkbox.jsx
 try { (() => {
-/* Square box, red fill, hard tick. Inspection-form logic. */
+/* Square box, red fill, hard square tick. Inspection-form logic. */
 function Checkbox({
   label,
+  hint,
   checked,
   defaultChecked,
   onChange,
   disabled,
-  hint,
-  style,
+  className,
   ...rest
 }) {
-  const [inner, setInner] = React.useState(!!defaultChecked);
-  const on = checked === undefined ? inner : checked;
-  const toggle = () => {
-    if (disabled) return;
-    if (checked === undefined) setInner(!on);
-    onChange && onChange(!on);
-  };
+  const classes = ["sl-checkbox"];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("label", {
-    onClick: toggle,
-    style: {
-      display: "inline-flex",
-      gap: 10,
-      alignItems: "flex-start",
-      cursor: disabled ? "not-allowed" : "pointer",
-      opacity: disabled ? 0.4 : 1,
-      ...style
-    },
+    className: classes.join(" ")
+  }, /*#__PURE__*/React.createElement("input", {
+    className: "sl-checkbox__input",
+    type: "checkbox",
+    disabled: disabled,
+    checked: checked,
+    defaultChecked: checked === undefined ? defaultChecked : undefined,
+    onChange: e => onChange?.(e.currentTarget.checked),
     ...rest
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      width: 16,
-      height: 16,
-      flex: "0 0 auto",
-      marginTop: 1,
-      border: "1.5px solid var(--rule)",
-      background: on ? "var(--red)" : "var(--surface-raised)",
-      display: "grid",
-      placeItems: "center",
-      transition: "var(--transition-control)"
-    }
-  }, on && /*#__PURE__*/React.createElement("span", {
-    style: {
-      width: 8,
-      height: 8,
-      background: "var(--paper)"
-    }
-  })), /*#__PURE__*/React.createElement("span", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 2
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 12,
-      letterSpacing: "var(--track-mono)",
-      color: "var(--text-body)"
-    }
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "sl-checkbox__label"
   }, label), hint && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      color: "var(--text-faint)"
-    }
-  }, hint)));
+    className: "sl-checkbox__hint"
+  }, hint));
 }
 __ds_scope.Checkbox=Checkbox;__ds_ns.Checkbox=Checkbox;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/forms/Checkbox.jsx",error:String(e.message||e)});}
 
 // components/forms/Input.jsx
 try { (() => {
+const SIZES = ["sm", "md", "lg"];
+
 /* Field label sits above in mono caps; the input itself is a hairline box, no radius. */
 function Input({
   label,
@@ -921,76 +884,35 @@ function Input({
   prefix,
   suffix,
   size = "md",
-  style,
-  wrapStyle,
+  className,
   ...rest
 }) {
-  const [focus, setFocus] = React.useState(false);
-  const h = size === "sm" ? "var(--control-h-sm)" : size === "lg" ? "var(--control-h-lg)" : "var(--control-h)";
+  const id = rest.id ?? React.useId();
+  const hintId = error || hint ? `${id}-message` : undefined;
+  const s = SIZES.includes(size) ? size : "md";
+  const classes = ["sl-field", `sl-field--${s}`];
+  if (error) classes.push("sl-field--invalid");
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("label", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 6,
-      ...wrapStyle
-    }
+    className: classes.join(" "),
+    htmlFor: id
   }, label && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      letterSpacing: "normal",
-      textTransform: "none",
-      color: "var(--text-muted)"
-    }
+    className: "sl-field__label"
   }, label), /*#__PURE__*/React.createElement("span", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      height: h,
-      background: "var(--surface-raised)",
-      border: `1px solid ${error ? "var(--red)" : focus ? "var(--carbon)" : "var(--rule-soft)"}`,
-      boxShadow: focus ? "inset 0 0 0 1px var(--carbon)" : "none"
-    }
+    className: "sl-field__control"
   }, prefix && /*#__PURE__*/React.createElement("span", {
-    style: {
-      padding: "0 8px",
-      fontFamily: "var(--font-text)",
-      fontSize: 12,
-      color: "var(--text-faint)"
-    }
+    className: "sl-field__prefix"
   }, prefix), /*#__PURE__*/React.createElement("input", {
-    onFocus: () => setFocus(true),
-    onBlur: () => setFocus(false),
-    style: {
-      flex: 1,
-      minWidth: 0,
-      height: "100%",
-      padding: "0 10px",
-      border: 0,
-      outline: "none",
-      background: "transparent",
-      color: "var(--text-body)",
-      fontFamily: "var(--font-text)",
-      fontSize: 13,
-      letterSpacing: "var(--track-mono)",
-      ...style
-    },
-    ...rest
+    className: "sl-field__input",
+    id: id,
+    ...rest,
+    "aria-invalid": error ? true : undefined,
+    "aria-describedby": hintId
   }), suffix && /*#__PURE__*/React.createElement("span", {
-    style: {
-      padding: "0 8px",
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      letterSpacing: "normal",
-      textTransform: "none",
-      color: "var(--text-faint)"
-    }
-  }, suffix)), (hint || error) && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      color: error ? "var(--red)" : "var(--text-faint)"
-    }
+    className: "sl-field__suffix"
+  }, suffix)), (error || hint) && /*#__PURE__*/React.createElement("span", {
+    className: "sl-field__message",
+    id: hintId
   }, error || hint));
 }
 __ds_scope.Input=Input;__ds_ns.Input=Input;
@@ -998,7 +920,7 @@ __ds_scope.Input=Input;__ds_ns.Input=Input;
 
 // components/forms/Radio.jsx
 try { (() => {
-/* Radio group. Square dots — the system has no circles except status LEDs. */
+/* Radio group. Square markers — the system has no circles except status LEDs. */
 function Radio({
   name,
   options = [],
@@ -1007,19 +929,16 @@ function Radio({
   onChange,
   direction = "column",
   disabled,
-  style,
+  className,
   ...rest
 }) {
-  const [inner, setInner] = React.useState(defaultValue);
-  const sel = value === undefined ? inner : value;
+  const sel = value === undefined ? defaultValue : value;
+  const classes = ["sl-radio"];
+  if (direction === "row") classes.push("sl-radio--row");
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("div", {
+    className: classes.join(" "),
     role: "radiogroup",
-    style: {
-      display: "flex",
-      flexDirection: direction,
-      gap: direction === "row" ? 20 : 10,
-      ...style
-    },
     ...rest
   }, options.map(o => {
     const v = typeof o === "string" ? o : o.value;
@@ -1027,40 +946,18 @@ function Radio({
     const on = sel === v;
     return /*#__PURE__*/React.createElement("label", {
       key: v,
-      onClick: () => {
-        if (disabled) return;
-        if (value === undefined) setInner(v);
-        onChange && onChange(v);
-      },
-      style: {
-        display: "inline-flex",
-        gap: 10,
-        alignItems: "center",
-        cursor: disabled ? "not-allowed" : "pointer",
-        opacity: disabled ? 0.4 : 1
-      }
-    }, /*#__PURE__*/React.createElement("span", {
-      style: {
-        width: 16,
-        height: 16,
-        flex: "0 0 auto",
-        border: "1.5px solid var(--rule)",
-        background: "var(--surface-raised)",
-        display: "grid",
-        placeItems: "center"
-      }
-    }, on && /*#__PURE__*/React.createElement("span", {
-      style: {
-        width: 8,
-        height: 8,
-        background: "var(--red)"
-      }
-    })), /*#__PURE__*/React.createElement("span", {
-      style: {
-        fontFamily: "var(--font-mono)",
-        fontSize: 12,
-        color: "var(--text-body)"
-      }
+      className: "sl-radio__option"
+    }, /*#__PURE__*/React.createElement("input", {
+      className: "sl-radio__input",
+      type: "radio",
+      name: name,
+      value: v,
+      disabled: disabled,
+      checked: value === undefined ? undefined : on,
+      defaultChecked: value === undefined ? on : undefined,
+      onChange: e => onChange?.(e.currentTarget.value)
+    }), /*#__PURE__*/React.createElement("span", {
+      className: "sl-radio__label"
     }, l));
   }));
 }
@@ -1069,51 +966,31 @@ __ds_scope.Radio=Radio;__ds_ns.Radio=Radio;
 
 // components/forms/Select.jsx
 try { (() => {
+const SIZES = ["sm", "md", "lg"];
+
+/* Native select in the sl-field chassis; the chevron is CSS-drawn, not a glyph. */
 function Select({
   label,
   options = [],
   hint,
   size = "md",
-  style,
-  wrapStyle,
+  className,
   ...rest
 }) {
-  const h = size === "sm" ? "var(--control-h-sm)" : size === "lg" ? "var(--control-h-lg)" : "var(--control-h)";
+  const id = rest.id ?? React.useId();
+  const s = SIZES.includes(size) ? size : "md";
+  const classes = ["sl-field", `sl-field--${s}`];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("label", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 6,
-      ...wrapStyle
-    }
+    className: classes.join(" "),
+    htmlFor: id
   }, label && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      letterSpacing: "normal",
-      textTransform: "none",
-      color: "var(--text-muted)"
-    }
+    className: "sl-field__label"
   }, label), /*#__PURE__*/React.createElement("span", {
-    style: {
-      position: "relative",
-      display: "block"
-    }
+    className: "sl-field__control"
   }, /*#__PURE__*/React.createElement("select", {
-    style: {
-      appearance: "none",
-      width: "100%",
-      height: h,
-      padding: "0 30px 0 10px",
-      background: "var(--surface-raised)",
-      border: "1px solid var(--rule-soft)",
-      borderRadius: 0,
-      color: "var(--text-body)",
-      fontFamily: "var(--font-text)",
-      fontSize: 13,
-      cursor: "pointer",
-      ...style
-    },
+    className: "sl-field__input",
+    id: id,
     ...rest
   }, options.map(o => {
     const v = typeof o === "string" ? o : o.value;
@@ -1123,22 +1000,10 @@ function Select({
       value: v
     }, l);
   })), /*#__PURE__*/React.createElement("span", {
-    style: {
-      position: "absolute",
-      right: 10,
-      top: "50%",
-      transform: "translateY(-50%)",
-      pointerEvents: "none",
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      color: "var(--text-muted)"
-    }
-  }, "▾")), hint && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      color: "var(--text-faint)"
-    }
+    className: "sl-field__chevron",
+    "aria-hidden": "true"
+  })), hint && /*#__PURE__*/React.createElement("span", {
+    className: "sl-field__message"
   }, hint));
 }
 __ds_scope.Select=Select;__ds_ns.Select=Select;
@@ -1146,63 +1011,36 @@ __ds_scope.Select=Select;__ds_ns.Select=Select;
 
 // components/forms/Switch.jsx
 try { (() => {
-/* Industrial rocker switch: square travel, ON/OFF legend, no easing bounce. */
+/* Industrial rocker switch: square travel, no bounce, no legend. */
 function Switch({
   checked,
   defaultChecked,
   onChange,
   label,
-  legend = true,
   disabled,
-  style,
+  className,
   ...rest
 }) {
-  const [inner, setInner] = React.useState(!!defaultChecked);
-  const on = checked === undefined ? inner : checked;
-  const toggle = () => {
-    if (disabled) return;
-    if (checked === undefined) setInner(!on);
-    onChange && onChange(!on);
-  };
+  const classes = ["sl-switch"];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("label", {
-    onClick: toggle,
-    style: {
-      display: "inline-flex",
-      alignItems: "center",
-      gap: 10,
-      cursor: disabled ? "not-allowed" : "pointer",
-      opacity: disabled ? 0.4 : 1,
-      ...style
-    },
+    className: classes.join(" ")
+  }, /*#__PURE__*/React.createElement("input", {
+    className: "sl-switch__input",
+    type: "checkbox",
+    role: "switch",
+    disabled: disabled,
+    checked: checked,
+    defaultChecked: checked === undefined ? defaultChecked : undefined,
+    onChange: e => onChange?.(e.currentTarget.checked),
     ...rest
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "sl-switch__track"
   }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      position: "relative",
-      width: 44,
-      height: 22,
-      border: "1px solid var(--rule)",
-      background: on ? "var(--carbon)" : "var(--paper-3)",
-      transition: "background-color var(--dur-fast) var(--ease-mech)"
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      position: "absolute",
-      top: 2,
-      left: on ? 24 : 2,
-      width: 16,
-      height: 16,
-      background: on ? "var(--paper)" : "var(--carbon)",
-      transition: "left var(--dur-fast) var(--ease-mech)"
-    }
-  })), (label || legend) && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      color: "var(--text-body)"
-    }
-  }, label || (on ? "ON" : "OFF")));
+    className: "sl-switch__thumb"
+  })), label && /*#__PURE__*/React.createElement("span", {
+    className: "sl-switch__label"
+  }, label));
 }
 __ds_scope.Switch=Switch;__ds_ns.Switch=Switch;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/forms/Switch.jsx",error:String(e.message||e)});}

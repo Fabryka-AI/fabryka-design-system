@@ -1,0 +1,83 @@
+/* Mono text field on the sl-field chassis. Styling lives in this file. */
+.sl-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sl-field__label {
+  font-family: var(--family-sans);
+  font-size: var(--size-label);
+  color: var(--text-muted);
+}
+
+.sl-field__control {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--control-h);
+  background: var(--surface-raised);
+  border: 1px solid var(--rule-soft);
+  transition: border-color var(--dur-fast) var(--ease-mech);
+}
+
+.sl-field--md .sl-field__control {
+  height: var(--control-h);
+}
+
+.sl-field--sm .sl-field__control {
+  height: var(--control-h-sm);
+}
+
+.sl-field--lg .sl-field__control {
+  height: var(--control-h-lg);
+}
+
+.sl-field--invalid .sl-field__control {
+  border-color: var(--red);
+}
+
+.sl-field__control:focus-within {
+  border-color: var(--carbon);
+  box-shadow: inset 0 0 0 1px var(--carbon);
+}
+
+.sl-field__prefix {
+  padding: 0 var(--space-2);
+  font-family: var(--family-sans);
+  font-size: var(--size-control-sm);
+  color: var(--text-faint);
+  flex: 0 0 auto;
+}
+
+.sl-field__suffix {
+  padding: 0 var(--space-2);
+  font-family: var(--family-sans);
+  font-size: var(--size-label);
+  color: var(--text-faint);
+  flex: 0 0 auto;
+}
+
+.sl-field__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 var(--space-2);
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--text-body);
+  font-family: var(--family-mono);
+  font-size: var(--size-mono);
+  letter-spacing: var(--track-mono);
+}
+
+.sl-field__message {
+  font-family: var(--family-sans);
+  font-size: var(--size-label);
+  color: var(--text-faint);
+}
+
+.sl-field--invalid .sl-field__message {
+  color: var(--red);
+}

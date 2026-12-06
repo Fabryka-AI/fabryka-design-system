@@ -20,6 +20,11 @@ const SAMPLES = {
   Card: [{ children: "Body" }, { label: "Machine", index: "004", tone: "carbon", hoverable: true, children: "Body" }],
   Tag: [{ children: "AWQ" }, { tone: "outlineRed", size: "sm", children: "CTX" }],
   StatusBadge: [{ state: "running", label: "Running" }, { state: "fail", label: "Fail", showDot: false }],
+  Input: [{ label: "API key", prefix: "sk-", suffix: "TOK", placeholder: "fbk" }, { label: "Endpoint", error: "Unreachable", size: "sm" }],
+  Select: [{ label: "Route", options: ["agents", "chat"] }],
+  Checkbox: [{ label: "Stream", defaultChecked: true, hint: "SSE" }, { label: "Off", disabled: true }],
+  Radio: [{ name: "quant", options: [{ value: "fp8", label: "FP8" }, "awq"], defaultValue: "awq" }],
+  Switch: [{ label: "Autosave", defaultChecked: true }, { checked: false, onChange: () => {} }],
 };
 
 test("components.css uses tokens only and loads nothing", () => {
@@ -121,4 +126,46 @@ test("StatusBadge: label is required copy from the caller, the dot animation liv
   assert.doesNotMatch(render(StatusBadge, { state: "fail", label: "Fail", showDot: false }), /sl-status__dot|sl-status--pulse/);
   assert.match(css, /@keyframes sl-blink/);
   assert.match(css, /\.sl-status--pulse \.sl-status__dot\s*\{[^}]*animation:/);
+});
+
+test("Input: label is tied to the input, hint and error are described", async () => {
+  const Input = await load("Input");
+  const html = render(Input, { label: "API key", prefix: "sk-", suffix: "TOK", hint: "Stored locally", placeholder: "fbk" });
+  const label = /^<label class="sl-field sl-field--md" for="([^"]+)">/.exec(html);
+  const input = /<input[^>]*>/.exec(html)[0];
+  const messageId = /aria-describedby="([^"]+)"/.exec(input)?.[1];
+  assert.ok(label, "root label");
+  assert.equal(/ id="([^"]+)"/.exec(input)[1], label[1], "label htmlFor matches the input id");
+  assert.match(html, /<span class="sl-field__label">API key<\/span><span class="sl-field__control"><span class="sl-field__prefix">sk-<\/span>/);
+  assert.match(input, /class="sl-field__input" id="[^"]+" placeholder="fbk"/);
+  assert.equal(messageId, `${label[1]}-message`);
+  assert.match(html, /<span class="sl-field__suffix">TOK<\/span>/);
+  assert.match(html, /<span class="sl-field__message" id="[^"]+-message">Stored locally<\/span>/);
+  assert.match(render(Input, { label: "Endpoint", error: "Unreachable" }), /sl-field--invalid/);
+  assert.match(render(Input, { label: "Endpoint", error: "Unreachable" }), /aria-invalid="true"/);
+  assert.match(render(Input, { label: "E", size: "sm" }), /sl-field--sm/);
+  assert.match(css, /\.sl-field__control:focus-within/);
+});
+
+test("Select: native select with caller options and a CSS chevron", async () => {
+  const Select = await load("Select");
+  const html = render(Select, { label: "Route", options: ["agents", { value: "chat", label: "Chat" }], defaultValue: "chat" });
+  assert.match(html, /^<label class="sl-field sl-field--md" for="([^"]+)">/);
+  assert.match(html, /<select class="sl-field__input"[^>]*><option value="agents">agents<\/option><option value="chat"[^>]*>Chat<\/option><\/select><span class="sl-field__chevron" aria-hidden="true"><\/span>/);
+  assert.doesNotMatch(html, /▾/);
+});
+
+test("Checkbox, Radio and Switch render native inputs with their state", async () => {
+  const Checkbox = await load("Checkbox"), Radio = await load("Radio"), Switch = await load("Switch");
+  const box = render(Checkbox, { label: "Stream", defaultChecked: true, hint: "SSE" });
+  assert.match(box, /^<label class="sl-checkbox"><input class="sl-checkbox__input" type="checkbox"[^>]*checked=""[^>]*\/><span class="sl-checkbox__label">Stream<\/span><span class="sl-checkbox__hint">SSE<\/span><\/label>$/);
+  const radio = render(Radio, { name: "quant", options: ["FP8", "AWQ"], defaultValue: "AWQ" });
+  assert.match(radio, /^<div class="sl-radio" role="radiogroup">/);
+  assert.equal([...radio.matchAll(/<input[^>]*type="radio"[^>]*name="quant"/g)].length, 2);
+  assert.match(radio, /checked=""[^>]*value="AWQ"/);
+  assert.match(render(Switch, { label: "Autosave", defaultChecked: true }), /<input[^>]*type="checkbox" role="switch"[^>]*checked=""/);
+  assert.doesNotMatch(render(Switch, { checked: false }), />ON<|>OFF</);
+  assert.match(css, /\.sl-switch__input:focus-visible/);
+  assert.match(css, /\.sl-checkbox__input:focus-visible/);
+  assert.match(css, /\.sl-radio__input:focus-visible/);
 });

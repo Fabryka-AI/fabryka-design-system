@@ -1,0 +1,93 @@
+/* 1:1 square icon button. Same chassis as Button. Styling lives in this file. */
+.sl-icon-button {
+  display: inline-grid;
+  place-items: center;
+  width: var(--control-h);
+  height: var(--control-h);
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-0);
+  cursor: pointer;
+  transition: var(--transition-control);
+}
+
+.sl-icon-button--sm {
+  width: var(--control-h-sm);
+  height: var(--control-h-sm);
+}
+
+.sl-icon-button--md {
+  width: var(--control-h);
+  height: var(--control-h);
+}
+
+.sl-icon-button--lg {
+  width: var(--control-h-lg);
+  height: var(--control-h-lg);
+}
+
+.sl-icon-button--primary {
+  background: var(--carbon);
+  color: var(--paper);
+  border-color: var(--carbon);
+}
+
+.sl-icon-button--accent {
+  background: var(--red);
+  color: var(--paper);
+  border-color: var(--red);
+}
+
+.sl-icon-button--solid {
+  background: var(--carbon);
+  color: var(--paper);
+  border-color: var(--carbon);
+}
+
+.sl-icon-button--secondary {
+  background: transparent;
+  color: var(--text-body);
+  border-color: var(--rule);
+}
+
+.sl-icon-button--ghost {
+  background: transparent;
+  color: var(--text-muted);
+  border-color: transparent;
+}
+
+/* Hover and active only on enabled controls. */
+.sl-icon-button:not([disabled]).sl-icon-button--primary:hover {
+  background: var(--carbon-3);
+  border-color: var(--carbon-3);
+}
+
+.sl-icon-button:not([disabled]).sl-icon-button--accent:hover {
+  background: var(--red-dark);
+  border-color: var(--red-dark);
+}
+
+.sl-icon-button:not([disabled]).sl-icon-button--solid:hover {
+  background: var(--carbon-3);
+  border-color: var(--carbon-3);
+}
+
+.sl-icon-button:not([disabled]).sl-icon-button--secondary:hover {
+  background: var(--carbon);
+  color: var(--surface);
+  border-color: var(--carbon);
+}
+
+.sl-icon-button:not([disabled]).sl-icon-button--ghost:hover {
+  color: var(--red);
+}
+
+.sl-icon-button[disabled] {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}
+
+.sl-icon-button:focus-visible {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}

@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"ca41ac925373","components/core/Card.jsx":"9f74bba6f101","components/core/IconButton.jsx":"535adc7f5524","components/core/StatusBadge.jsx":"16aa56635fe7","components/core/Tag.jsx":"1a036cba0e63","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"ebb0606d8bed","components/forms/Input.jsx":"9781ca8e48c5","components/forms/Radio.jsx":"474b1c56a2f1","components/forms/Select.jsx":"73bc029e5b50","components/forms/Switch.jsx":"92a8f077fdb6","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"257b8001a30c","components/navigation/Tabs.jsx":"79897284c8c1","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"ca41ac925373","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"6bf3ae0b2ab7","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"ebb0606d8bed","components/forms/Input.jsx":"9781ca8e48c5","components/forms/Radio.jsx":"474b1c56a2f1","components/forms/Select.jsx":"73bc029e5b50","components/forms/Switch.jsx":"92a8f077fdb6","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"257b8001a30c","components/navigation/Tabs.jsx":"79897284c8c1","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
 (()=>{const __ds_ns=(window.FabrykaDesignSystem_ec938d=window.FabrykaDesignSystem_ec938d||{});const __ds_scope={};__ds_ns.__errors=[];
 // components/core/Button.jsx
 try { (() => {
@@ -53,67 +53,36 @@ __ds_scope.Button=Button;__ds_ns.Button=Button;
 
 // components/core/Card.jsx
 try { (() => {
-/* Hairline square panel. Optional mono header rail and corner index. */
+const TONES = ["paper", "flat", "carbon", "red"];
+
+/* Hairline square panel. Optional mono header rail and corner index. Styling lives in Card.css. */
 function Card({
   label,
   index,
-  children,
   tone = "paper",
-  pad = "var(--card-pad)",
   hoverable,
+  flush,
+  className,
+  children,
   style,
   ...rest
 }) {
-  const [over, setOver] = React.useState(false);
-  const tones = {
-    paper: {
-      background: "var(--surface-card)",
-      color: "var(--text-body)"
-    },
-    flat: {
-      background: "transparent",
-      color: "var(--text-body)"
-    },
-    carbon: {
-      background: "var(--carbon)",
-      color: "var(--paper)"
-    },
-    red: {
-      background: "var(--red)",
-      color: "var(--paper)"
-    }
-  };
+  const t = TONES.includes(tone) ? tone : "paper";
+  const classes = ["sl-card", `sl-card--${t}`];
+  if (hoverable) classes.push("sl-card--hoverable");
+  if (flush) classes.push("sl-card--flush");
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("div", {
-    onMouseEnter: () => setOver(true),
-    onMouseLeave: () => setOver(false),
-    style: {
-      border: "1px solid var(--rule)",
-      borderRadius: 0,
-      transition: "var(--transition-control)",
-      ...tones[tone],
-      ...(hoverable && over ? {
-        background: tone === "carbon" ? "var(--carbon-3)" : "var(--paper-2)"
-      } : null),
-      ...style
-    },
+    className: classes.join(" "),
     ...rest
   }, (label || index) && /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      justifyContent: "space-between",
-      gap: 12,
-      padding: "7px 12px",
-      borderBottom: "1px solid var(--rule-soft)",
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      opacity: 0.85
-    }
-  }, /*#__PURE__*/React.createElement("span", null, label), /*#__PURE__*/React.createElement("span", null, index)), /*#__PURE__*/React.createElement("div", {
-    style: {
-      padding: pad
-    }
+    className: "sl-card__header"
+  }, label && /*#__PURE__*/React.createElement("span", {
+    className: "sl-card__label"
+  }, label), index && /*#__PURE__*/React.createElement("span", {
+    className: "sl-card__index"
+  }, index)), /*#__PURE__*/React.createElement("div", {
+    className: "sl-card__body"
   }, children));
 }
 __ds_scope.Card=Card;__ds_ns.Card=Card;
@@ -121,212 +90,87 @@ __ds_scope.Card=Card;__ds_ns.Card=Card;
 
 // components/core/IconButton.jsx
 try { (() => {
-const {
-  Icon
-} = __ds_scope;
+const VARIANTS = ["primary", "accent", "solid", "secondary", "ghost"];
+const SIZES = ["sm", "md", "lg"];
 
-/* Square icon button. Same chassis as Button, 1:1 footprint. */
+/* Square icon button. Same chassis as Button, 1:1 footprint. Styling lives in IconButton.css. */
 function IconButton({
   icon,
   label,
   variant = "secondary",
   size = "md",
+  className,
   disabled,
   style,
   ...rest
 }) {
-  const dim = size === "sm" ? 28 : size === "lg" ? 46 : 36;
-  const [over, setOver] = React.useState(false);
-  const variants = {
-    primary: {
-      background: "var(--carbon)",
-      color: "var(--paper)",
-      borderColor: "var(--carbon)"
-    },
-    accent: {
-      background: "var(--red)",
-      color: "var(--paper)",
-      borderColor: "var(--red)"
-    },
-    solid: {
-      background: "var(--carbon)",
-      color: "var(--paper)",
-      borderColor: "var(--carbon)"
-    },
-    secondary: {
-      background: "transparent",
-      color: "var(--text-body)",
-      borderColor: "var(--rule)"
-    },
-    ghost: {
-      background: "transparent",
-      color: "var(--text-muted)",
-      borderColor: "transparent"
-    }
-  };
-  const hovered = over && !disabled ? variant === "accent" ? {
-    background: "var(--red-dark)"
-  } : variant === "primary" ? {
-    background: "var(--carbon-3)"
-  } : variant === "ghost" ? {
-    color: "var(--red)"
-  } : {
-    background: "var(--carbon)",
-    color: "var(--surface)",
-    borderColor: "var(--carbon)"
-  } : null;
+  if (typeof icon === "string") throw new Error("IconButton: icon must be a React node; the CDN-loaded Icon is not shipped");
+  const v = VARIANTS.includes(variant) ? variant : "secondary";
+  const s = SIZES.includes(size) ? size : "md";
+  const classes = ["sl-icon-button", `sl-icon-button--${v}`, `sl-icon-button--${s}`];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("button", {
+    className: classes.join(" "),
     type: "button",
     "aria-label": label,
-    title: label,
     disabled: disabled,
-    onMouseEnter: () => setOver(true),
-    onMouseLeave: () => setOver(false),
-    style: {
-      display: "inline-grid",
-      placeItems: "center",
-      width: dim,
-      height: dim,
-      border: "1px solid var(--rule)",
-      borderRadius: 0,
-      cursor: disabled ? "not-allowed" : "pointer",
-      opacity: disabled ? 0.38 : 1,
-      transition: "var(--transition-control)",
-      ...variants[variant],
-      ...hovered,
-      ...style
-    },
     ...rest
-  }, typeof icon === "string" ? /*#__PURE__*/React.createElement(Icon, {
-    name: icon,
-    size: size === "sm" ? 13 : 16
-  }) : icon);
+  }, icon);
 }
 __ds_scope.IconButton=IconButton;__ds_ns.IconButton=IconButton;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/core/IconButton.jsx",error:String(e.message||e)});}
 
 // components/core/StatusBadge.jsx
 try { (() => {
-const STATES = {
-  live: {
-    label: "LIVE",
-    color: "var(--status-live)",
-    pulse: true
-  },
-  running: {
-    label: "RUNNING",
-    color: "var(--status-live)",
-    pulse: true
-  },
-  pass: {
-    label: "PASS",
-    color: "var(--status-pass)"
-  },
-  fail: {
-    label: "FAIL",
-    color: "var(--status-fail)"
-  },
-  warn: {
-    label: "DEGRADED",
-    color: "var(--status-warn)"
-  },
-  queued: {
-    label: "QUEUED",
-    color: "var(--status-idle)"
-  },
-  offline: {
-    label: "OFFLINE",
-    color: "var(--status-idle)"
-  }
-};
+const STATES = ["live", "running", "pass", "fail", "warn", "queued", "offline"];
+const PULSE = ["live", "running"];
 
-/* State, not decoration. Green appears ONLY through this component. */
+/* State, not decoration. Green appears ONLY through this component. Styling lives in StatusBadge.css. */
 function StatusBadge({
   state = "live",
   label,
   showDot = true,
+  className,
   style,
   ...rest
 }) {
-  const s = STATES[state] || STATES.live;
+  const s = STATES.includes(state) ? state : "live";
+  const classes = ["sl-status", `sl-status--${s}`];
+  if (PULSE.includes(s)) classes.push("sl-status--pulse");
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("span", {
-    style: {
-      display: "inline-flex",
-      alignItems: "center",
-      gap: 6,
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      color: "var(--text-body)",
-      ...style
-    },
+    className: classes.join(" "),
     ...rest
   }, showDot && /*#__PURE__*/React.createElement("span", {
-    style: {
-      width: "var(--dot-size)",
-      height: "var(--dot-size)",
-      borderRadius: "var(--radius-dot)",
-      background: s.color,
-      animation: s.pulse ? "f-blink var(--blink) steps(2,end) infinite" : "none"
-    }
-  }), /*#__PURE__*/React.createElement("span", null, label || s.label), /*#__PURE__*/React.createElement("style", null, "@keyframes f-blink{0%,60%{opacity:1}61%,100%{opacity:.25}}"));
+    className: "sl-status__dot"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "sl-status__label"
+  }, label));
 }
 __ds_scope.StatusBadge=StatusBadge;__ds_ns.StatusBadge=StatusBadge;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/core/StatusBadge.jsx",error:String(e.message||e)});}
 
 // components/core/Tag.jsx
 try { (() => {
-/* Machine-label tag: mono, caps, hairline box. Used for routes, quantizations, lines. */
+const TONES = ["default", "muted", "red", "carbon", "outlineRed"];
+const SIZES = ["sm", "md"];
+
+/* Machine-label tag: mono, caps, hairline box. Used for routes, quantizations, lines. Styling lives in Tag.css. */
 function Tag({
   children,
   tone = "default",
   size = "md",
+  className,
   style,
   ...rest
 }) {
-  const tones = {
-    default: {
-      color: "var(--text-body)",
-      borderColor: "var(--rule-soft)",
-      background: "transparent"
-    },
-    muted: {
-      color: "var(--text-muted)",
-      borderColor: "var(--rule-faint)",
-      background: "transparent"
-    },
-    red: {
-      color: "var(--paper)",
-      borderColor: "var(--red)",
-      background: "var(--red)"
-    },
-    carbon: {
-      color: "var(--surface)",
-      borderColor: "var(--carbon)",
-      background: "var(--carbon)"
-    },
-    outlineRed: {
-      color: "var(--red)",
-      borderColor: "var(--red)",
-      background: "transparent"
-    }
-  };
-  const pad = size === "sm" ? "2px 5px" : "3px 7px";
+  const t = TONES.includes(tone) ? tone : "default";
+  const s = SIZES.includes(size) ? size : "md";
+  const cls = t === "outlineRed" ? "outline-red" : t;
+  const classes = ["sl-tag", `sl-tag--${cls}`, `sl-tag--${s}`];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("span", {
-    style: {
-      display: "inline-block",
-      fontFamily: "var(--font-mono)",
-      fontSize: size === "sm" ? 10 : 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      lineHeight: 1.3,
-      padding: pad,
-      border: "1px solid",
-      borderRadius: 0,
-      ...tones[tone],
-      ...style
-    },
+    className: classes.join(" "),
     ...rest
   }, children);
 }

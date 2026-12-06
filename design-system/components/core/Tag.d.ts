@@ -1,8 +1,8 @@
 /** Machine-label tag for routes, quantizations, lines, model families. */
-export interface TagProps {
+export interface TagProps extends React.HTMLAttributes<HTMLElement> {
   children?: React.ReactNode;
   tone?: "default" | "muted" | "red" | "carbon" | "outlineRed";
   size?: "sm" | "md";
-  style?: React.CSSProperties;
+  className?: string;
 }
 export function Tag(props: TagProps): JSX.Element;

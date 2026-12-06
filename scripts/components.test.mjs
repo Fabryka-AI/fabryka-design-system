@@ -16,6 +16,10 @@ const render = (Component, props) => renderToStaticMarkup(h(Component, props));
 // Props that exercise every variant of a component; one entry per shipped component.
 const SAMPLES = {
   Button: [{ children: "Read the docs" }, { variant: "accent", size: "lg", block: true, href: "/x", iconLeft: h("i"), children: "Go" }],
+  IconButton: [{ icon: h("i"), label: "Copy" }, { icon: h("i"), label: "Open", variant: "ghost", size: "sm" }],
+  Card: [{ children: "Body" }, { label: "Machine", index: "004", tone: "carbon", hoverable: true, children: "Body" }],
+  Tag: [{ children: "AWQ" }, { tone: "outlineRed", size: "sm", children: "CTX" }],
+  StatusBadge: [{ state: "running", label: "Running" }, { state: "fail", label: "Fail", showDot: false }],
 };
 
 test("components.css uses tokens only and loads nothing", () => {
@@ -87,4 +91,34 @@ test("Button: className is appended, a disabled link is aria-disabled, icons are
   assert.match(render(Button, { iconLeft: h("i"), children: "Go" }), /<span class="sl-button__icon"><i><\/i><\/span>Go/);
   assert.match(css, /\.sl-button--primary:hover/);
   assert.match(css, /\.sl-button:focus-visible/);
+});
+
+test("IconButton: label becomes aria-label, a string icon is rejected", async () => {
+  const IconButton = await load("IconButton");
+  assert.match(render(IconButton, { icon: h("i"), label: "Copy" }), /^<button class="sl-icon-button sl-icon-button--secondary sl-icon-button--md" type="button" aria-label="Copy"><i><\/i><\/button>$/);
+  assert.match(render(IconButton, { icon: h("i"), label: "Open", variant: "ghost", size: "sm" }), /sl-icon-button--ghost sl-icon-button--sm/);
+  assert.throws(() => render(IconButton, { icon: "copy", label: "Copy" }), /IconButton: icon must be a React node/);
+  assert.match(css, /\.sl-icon-button:focus-visible/);
+});
+
+test("Card: header only with label or index, tone and flags are classes", async () => {
+  const Card = await load("Card");
+  assert.match(render(Card, { children: "Body" }), /^<div class="sl-card sl-card--paper"><div class="sl-card__body">Body<\/div><\/div>$/);
+  assert.match(render(Card, { label: "Machine", index: "004", tone: "carbon", hoverable: true, flush: true, className: "grid-card", children: "Body" }),
+    /^<div class="sl-card sl-card--carbon sl-card--hoverable sl-card--flush grid-card"><div class="sl-card__header"><span class="sl-card__label">Machine<\/span><span class="sl-card__index">004<\/span><\/div><div class="sl-card__body">/);
+  assert.match(css, /\.sl-card--hoverable:hover/);
+});
+
+test("Tag: tones and sizes are classes", async () => {
+  const Tag = await load("Tag");
+  assert.match(render(Tag, { children: "AWQ" }), /^<span class="sl-tag sl-tag--default sl-tag--md">AWQ<\/span>$/);
+  assert.match(render(Tag, { tone: "outlineRed", size: "sm", children: "CTX" }), /sl-tag--outline-red sl-tag--sm/);
+});
+
+test("StatusBadge: label is required copy from the caller, the dot animation lives in CSS", async () => {
+  const StatusBadge = await load("StatusBadge");
+  assert.match(render(StatusBadge, { state: "running", label: "Running" }), /^<span class="sl-status sl-status--running sl-status--pulse"><span class="sl-status__dot"><\/span><span class="sl-status__label">Running<\/span><\/span>$/);
+  assert.doesNotMatch(render(StatusBadge, { state: "fail", label: "Fail", showDot: false }), /sl-status__dot|sl-status--pulse/);
+  assert.match(css, /@keyframes sl-blink/);
+  assert.match(css, /\.sl-status--pulse \.sl-status__dot\s*\{[^}]*animation:/);
 });

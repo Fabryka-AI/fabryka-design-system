@@ -6,7 +6,7 @@ import * as babel from "@babel/core";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 // The single list of shipped components; later tasks append to it.
-export const SHIPPED = [["core", "Button"]];
+export const SHIPPED = [["core", "Button"], ["core", "IconButton"], ["core", "Card"], ["core", "Tag"], ["core", "StatusBadge"]];
 
 export function buildComponentsCss() {
   return SHIPPED.map(([group, name]) =>

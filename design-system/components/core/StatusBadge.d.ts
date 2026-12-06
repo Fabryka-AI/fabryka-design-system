@@ -1,9 +1,9 @@
 /** Live machine state with an LED dot. The ONLY place signal green is allowed. */
-export interface StatusBadgeProps {
+export interface StatusBadgeProps extends React.HTMLAttributes<HTMLElement> {
   state?: "live" | "running" | "pass" | "fail" | "warn" | "queued" | "offline";
-  /** Overrides the default caps label for the state. */
-  label?: string;
+  /** Required: rendered as the label. No default. */
+  label: string;
   showDot?: boolean;
-  style?: React.CSSProperties;
+  className?: string;
 }
 export function StatusBadge(props: StatusBadgeProps): JSX.Element;

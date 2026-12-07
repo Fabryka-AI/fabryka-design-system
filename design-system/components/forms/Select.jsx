@@ -3,7 +3,7 @@ import React from "react";
 const SIZES = ["sm", "md", "lg"];
 
 /* Native select in the sl-field chassis; the chevron is CSS-drawn, not a glyph. */
-export function Select({ label, options = [], hint, size = "md", className, ...rest }) {
+export function Select({ label, options = [], hint, size = "md", className, style, ...rest }) {
   const id = rest.id ?? React.useId();
   const s = SIZES.includes(size) ? size : "md";
   const classes = ["sl-field", `sl-field--${s}`];

@@ -11,8 +11,8 @@ export function Button({ variant = "primary", size = "md", disabled, block, href
   const classes = ["sl-button", `sl-button--${v}`, `sl-button--${s}`];
   if (block) classes.push("sl-button--block");
   if (className) classes.push(className);
-  const iconLeftNode = iconLeft !== undefined ? <span className="sl-button__icon">{iconLeft}</span> : null;
-  const iconRightNode = iconRight !== undefined ? <span className="sl-button__icon">{iconRight}</span> : null;
+  const iconLeftNode = iconLeft ? <span className="sl-button__icon">{iconLeft}</span> : null;
+  const iconRightNode = iconRight ? <span className="sl-button__icon">{iconRight}</span> : null;
   const inner = <>{iconLeftNode}{children}{iconRightNode}</>;
   if (Tag === "button") {
     return <button className={classes.join(" ")} type="button" disabled={disabled} {...rest}>{inner}</button>;

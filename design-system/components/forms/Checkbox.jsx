@@ -1,7 +1,7 @@
 import React from "react";
 
 /* Square box, red fill, hard square tick. Inspection-form logic. */
-export function Checkbox({ label, hint, checked, defaultChecked, onChange, disabled, className, ...rest }) {
+export function Checkbox({ label, hint, checked, defaultChecked, onChange, disabled, className, style, ...rest }) {
   const classes = ["sl-checkbox"];
   if (className) classes.push(className);
   return (

@@ -1,13 +1,13 @@
 import React from "react";
 
 /* Radio group. Square markers — the system has no circles except status LEDs. */
-export function Radio({ name, options = [], value, defaultValue, onChange, direction = "column", disabled, className, ...rest }) {
+export function Radio({ name, options = [], value, defaultValue, onChange, direction = "column", disabled, className, style, ...rest }) {
   const sel = value === undefined ? defaultValue : value;
   const classes = ["sl-radio"];
   if (direction === "row") classes.push("sl-radio--row");
   if (className) classes.push(className);
   return (
-    <div className={classes.join(" ")} role="radiogroup" {...rest}>
+    <div className={classes.join(" ")} {...rest} role="radiogroup">
       {options.map((o) => {
         const v = typeof o === "string" ? o : o.value;
         const l = typeof o === "string" ? o : o.label;

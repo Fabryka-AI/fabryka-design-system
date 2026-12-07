@@ -1,5 +1,5 @@
 /** Machine-label tag for routes, quantizations, lines, model families. */
-export interface TagProps extends React.HTMLAttributes<HTMLElement> {
+export interface TagProps extends Omit<React.HTMLAttributes<HTMLElement>, "style"> {
   children?: React.ReactNode;
   tone?: "default" | "muted" | "red" | "carbon" | "outlineRed";
   size?: "sm" | "md";

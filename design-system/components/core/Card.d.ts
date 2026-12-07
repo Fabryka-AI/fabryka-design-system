@@ -1,5 +1,5 @@
 /** Hairline square panel with an optional mono header rail and corner index. */
-export interface CardProps extends React.HTMLAttributes<HTMLElement> {
+export interface CardProps extends Omit<React.HTMLAttributes<HTMLElement>, "style"> {
   /** Left-hand rail label, mono caps. */
   label?: string;
   /** Right-hand rail index, e.g. "004". */

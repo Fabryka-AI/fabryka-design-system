@@ -1,4 +1,4 @@
-/** Square mono-caps button. Red = the one action that matters on a page.
+/** Square button. Red = the one action that matters on a page.
  * @startingPoint section="Core" subtitle="Buttons, tags, status, cards" viewport="700x260" */
 export interface ButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, "type" | "style"> {
   /** primary = Fabryka red, accent = alias of red, solid = carbon, secondary = hairline, ghost = bare. */

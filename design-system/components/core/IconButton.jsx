@@ -11,7 +11,7 @@ export function IconButton({ icon, label, variant = "secondary", size = "md", cl
   const classes = ["sl-icon-button", `sl-icon-button--${v}`, `sl-icon-button--${s}`];
   if (className) classes.push(className);
   return (
-    <button className={classes.join(" ")} type="button" aria-label={label} disabled={disabled} {...rest}>
+    <button className={classes.join(" ")} type="button" disabled={disabled} {...rest} aria-label={label}>
       {icon}
     </button>
   );

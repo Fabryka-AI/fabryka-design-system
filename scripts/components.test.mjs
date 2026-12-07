@@ -50,6 +50,14 @@ test("shipped components render no style attribute and no style element", async 
   }
 });
 
+test("a caller-passed style is discarded in every shipped component", async () => {
+  for (const [, name] of SHIPPED) {
+    const Component = await load(name);
+    const html = render(Component, { ...SAMPLES[name][0], style: "color: red" });
+    assert.doesNotMatch(html, /\sstyle=/, name);
+  }
+});
+
 test("every class a component renders is defined in components.css", async () => {
   const declared = new Set([...css.matchAll(/\.(sl-[a-z0-9_-]+)/g)].map((m) => m[1]));
   for (const [, name] of SHIPPED) {

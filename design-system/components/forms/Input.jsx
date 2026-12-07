@@ -3,7 +3,7 @@ import React from "react";
 const SIZES = ["sm", "md", "lg"];
 
 /* Field label sits above in mono caps; the input itself is a hairline box, no radius. */
-export function Input({ label, hint, error, prefix, suffix, size = "md", className, ...rest }) {
+export function Input({ label, hint, error, prefix, suffix, size = "md", className, style, ...rest }) {
   const id = rest.id ?? React.useId();
   const hintId = error || hint ? `${id}-message` : undefined;
   const s = SIZES.includes(size) ? size : "md";

@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"ca41ac925373","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"6bf3ae0b2ab7","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"9dc7adf07d2a","components/forms/Input.jsx":"5c4285f7071c","components/forms/Radio.jsx":"bf3e1e5ac9ef","components/forms/Select.jsx":"d3038805a9ef","components/forms/Switch.jsx":"0ecc62a7aa9e","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"2dd355299d73","components/navigation/Tabs.jsx":"789a787c13b2","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"1ab2899c117d","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"67ab16fdfb7e","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"8078eb9d25db","components/forms/Input.jsx":"f4681cbe3412","components/forms/Radio.jsx":"ddcd69755952","components/forms/Select.jsx":"43ee15b556b9","components/forms/Switch.jsx":"2508a525a201","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"2dd355299d73","components/navigation/Tabs.jsx":"789a787c13b2","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
 (()=>{const __ds_ns=(window.FabrykaDesignSystem_ec938d=window.FabrykaDesignSystem_ec938d||{});const __ds_scope={};__ds_ns.__errors=[];
 // components/core/Button.jsx
 try { (() => {
@@ -26,10 +26,10 @@ function Button({
   const classes = ["sl-button", `sl-button--${v}`, `sl-button--${s}`];
   if (block) classes.push("sl-button--block");
   if (className) classes.push(className);
-  const iconLeftNode = iconLeft !== undefined ? /*#__PURE__*/React.createElement("span", {
+  const iconLeftNode = iconLeft ? /*#__PURE__*/React.createElement("span", {
     className: "sl-button__icon"
   }, iconLeft) : null;
-  const iconRightNode = iconRight !== undefined ? /*#__PURE__*/React.createElement("span", {
+  const iconRightNode = iconRight ? /*#__PURE__*/React.createElement("span", {
     className: "sl-button__icon"
   }, iconRight) : null;
   const inner = /*#__PURE__*/React.createElement(React.Fragment, null, iconLeftNode, children, iconRightNode);
@@ -112,9 +112,9 @@ function IconButton({
   return /*#__PURE__*/React.createElement("button", {
     className: classes.join(" "),
     type: "button",
-    "aria-label": label,
     disabled: disabled,
-    ...rest
+    ...rest,
+    "aria-label": label
   }, icon);
 }
 __ds_scope.IconButton=IconButton;__ds_ns.IconButton=IconButton;
@@ -849,6 +849,7 @@ function Checkbox({
   onChange,
   disabled,
   className,
+  style,
   ...rest
 }) {
   const classes = ["sl-checkbox"];
@@ -885,6 +886,7 @@ function Input({
   suffix,
   size = "md",
   className,
+  style,
   ...rest
 }) {
   const id = rest.id ?? React.useId();
@@ -930,6 +932,7 @@ function Radio({
   direction = "column",
   disabled,
   className,
+  style,
   ...rest
 }) {
   const sel = value === undefined ? defaultValue : value;
@@ -938,8 +941,8 @@ function Radio({
   if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("div", {
     className: classes.join(" "),
-    role: "radiogroup",
-    ...rest
+    ...rest,
+    role: "radiogroup"
   }, options.map(o => {
     const v = typeof o === "string" ? o : o.value;
     const l = typeof o === "string" ? o : o.label;
@@ -975,6 +978,7 @@ function Select({
   hint,
   size = "md",
   className,
+  style,
   ...rest
 }) {
   const id = rest.id ?? React.useId();
@@ -1019,6 +1023,7 @@ function Switch({
   label,
   disabled,
   className,
+  style,
   ...rest
 }) {
   const classes = ["sl-switch"];
@@ -1027,13 +1032,13 @@ function Switch({
     className: classes.join(" ")
   }, /*#__PURE__*/React.createElement("input", {
     className: "sl-switch__input",
-    type: "checkbox",
-    role: "switch",
     disabled: disabled,
     checked: checked,
     defaultChecked: checked === undefined ? defaultChecked : undefined,
     onChange: e => onChange?.(e.currentTarget.checked),
-    ...rest
+    ...rest,
+    type: "checkbox",
+    role: "switch"
   }), /*#__PURE__*/React.createElement("span", {
     className: "sl-switch__track"
   }, /*#__PURE__*/React.createElement("span", {

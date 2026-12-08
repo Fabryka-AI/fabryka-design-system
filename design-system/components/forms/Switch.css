@@ -1,0 +1,65 @@
+/* Industrial rocker switch: square travel, no bounce, no legend. Styling lives in this file. */
+.sl-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  cursor: pointer;
+}
+
+.sl-switch__input {
+  position: absolute;
+  width: var(--sr-only-size);
+  height: var(--sr-only-size);
+  margin: 0;
+  opacity: 0;
+  clip: rect(0 0 0 0);
+}
+
+.sl-switch__track {
+  position: relative;
+  width: var(--control-h-lg);
+  height: var(--control-h-sm);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-0);
+  background: var(--paper-3);
+  transition: background-color var(--dur-fast) var(--ease-mech), border-color var(--dur-fast) var(--ease-mech);
+}
+
+.sl-switch__thumb {
+  position: absolute;
+  top: 50%;
+  left: var(--space-1);
+  width: var(--space-4);
+  height: var(--space-4);
+  background: var(--carbon);
+  transform: translateY(-50%);
+  transition: left var(--dur-fast) var(--ease-mech), background-color var(--dur-fast) var(--ease-mech);
+}
+
+.sl-switch__input:checked ~ .sl-switch__track {
+  background: var(--carbon);
+  border-color: var(--carbon);
+}
+
+.sl-switch__input:checked ~ .sl-switch__track .sl-switch__thumb {
+  left: calc(100% - var(--space-4) - var(--space-1));
+  background: var(--paper);
+}
+
+.sl-switch__input:focus-visible ~ .sl-switch__track {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.sl-switch:has(.sl-switch__input[disabled]) {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}
+
+.sl-switch__label {
+  font-family: var(--family-mono);
+  font-size: var(--size-label);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--text-body);
+}

@@ -1,144 +1,61 @@
-/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"421ad699e385","components/core/Card.jsx":"9f74bba6f101","components/core/IconButton.jsx":"535adc7f5524","components/core/StatusBadge.jsx":"16aa56635fe7","components/core/Tag.jsx":"1a036cba0e63","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"ebb0606d8bed","components/forms/Input.jsx":"9781ca8e48c5","components/forms/Radio.jsx":"474b1c56a2f1","components/forms/Select.jsx":"73bc029e5b50","components/forms/Switch.jsx":"92a8f077fdb6","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"257b8001a30c","components/navigation/Tabs.jsx":"79897284c8c1","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"c8a5a996de48","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"67ab16fdfb7e","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"8078eb9d25db","components/forms/Input.jsx":"2acda3bc49e6","components/forms/Radio.jsx":"ddcd69755952","components/forms/Select.jsx":"301a82470192","components/forms/Switch.jsx":"2508a525a201","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"2dd355299d73","components/navigation/Tabs.jsx":"d24ad2ffd351","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
 (()=>{const __ds_ns=(window.FabrykaDesignSystem_ec938d=window.FabrykaDesignSystem_ec938d||{});const __ds_scope={};__ds_ns.__errors=[];
 // components/core/Button.jsx
 try { (() => {
-const SIZES = {
-  sm: {
-    h: "var(--control-h-sm)",
-    px: 10,
-    fs: 11,
-    gap: 6
-  },
-  md: {
-    h: "var(--control-h)",
-    px: 16,
-    fs: 12,
-    gap: 8
-  },
-  lg: {
-    h: "var(--control-h-lg)",
-    px: 22,
-    fs: 13,
-    gap: 10
-  }
-};
+const VARIANTS = ["primary", "accent", "solid", "secondary", "ghost"];
+const SIZES = ["sm", "md", "lg"];
 
-/* Square, mono-labelled, uppercase. No radius, no gradient, no soft shadow. */
+/* Square button. No radius, no gradient, no soft shadow. Styling lives in Button.css. */
 function Button({
   variant = "primary",
   size = "md",
   disabled,
   block,
   href,
+  as,
+  className,
   children,
   iconLeft,
   iconRight,
   style,
   ...rest
 }) {
-  const s = SIZES[size] || SIZES.md;
-  const base = {
-    display: block ? "flex" : "inline-flex",
-    width: block ? "100%" : undefined,
-    alignItems: "center",
-    justifyContent: "center",
-    gap: s.gap,
-    height: s.h,
-    padding: `0 ${s.px}px`,
-    fontFamily: "var(--font-text)",
-    fontSize: s.fs,
-    fontWeight: 500,
-    letterSpacing: "normal",
-    textTransform: "none",
-    borderRadius: 0,
-    border: "1px solid var(--rule)",
-    cursor: disabled ? "not-allowed" : "pointer",
-    textDecoration: "none",
-    transition: "var(--transition-control)",
-    opacity: disabled ? 0.38 : 1,
-    whiteSpace: "nowrap"
-  };
-  const variants = {
-    primary: {
-      background: "var(--carbon)",
-      color: "var(--paper)",
-      borderColor: "var(--carbon)"
-    },
-    accent: {
-      background: "var(--red)",
-      color: "var(--paper)",
-      borderColor: "var(--red)"
-    },
-    solid: {
-      background: "var(--carbon)",
-      color: "var(--paper)",
-      borderColor: "var(--carbon)"
-    },
-    secondary: {
-      background: "transparent",
-      color: "var(--text-body)",
-      borderColor: "var(--rule)"
-    },
-    ghost: {
-      background: "transparent",
-      color: "var(--text-body)",
-      borderColor: "transparent"
-    }
-  };
-  const hover = {
-    primary: {
-      background: "var(--carbon-3)",
-      borderColor: "var(--carbon-3)"
-    },
-    accent: {
-      background: "var(--red-dark)",
-      borderColor: "var(--red-dark)"
-    },
-    solid: {
-      background: "var(--carbon-3)",
-      borderColor: "var(--carbon-3)"
-    },
-    secondary: {
-      background: "var(--carbon)",
-      color: "var(--surface)",
-      borderColor: "var(--carbon)"
-    },
-    ghost: {
-      color: "var(--red)"
-    }
-  };
-  const [over, setOver] = React.useState(false);
-  const [down, setDown] = React.useState(false);
-  const st = {
-    ...base,
-    ...variants[variant],
-    ...(over && !disabled ? hover[variant] : null),
-    ...(down && !disabled ? {
-      transform: "translateY(1px)"
-    } : null),
-    ...style
-  };
-  const handlers = {
-    onMouseEnter: () => setOver(true),
-    onMouseLeave: () => {
-      setOver(false);
-      setDown(false);
-    },
-    onMouseDown: () => setDown(true),
-    onMouseUp: () => setDown(false)
-  };
-  const inner = /*#__PURE__*/React.createElement(React.Fragment, null, iconLeft, children, iconRight);
-  if (href && !disabled) return /*#__PURE__*/React.createElement("a", {
+  const Tag = as ?? (href ? "a" : "button");
+  const v = VARIANTS.includes(variant) ? variant : "primary";
+  const s = SIZES.includes(size) ? size : "md";
+  const classes = ["sl-button", `sl-button--${v}`, `sl-button--${s}`];
+  if (block) classes.push("sl-button--block");
+  if (className) classes.push(className);
+  const iconLeftNode = iconLeft ? /*#__PURE__*/React.createElement("span", {
+    className: "sl-button__icon"
+  }, iconLeft) : null;
+  const iconRightNode = iconRight ? /*#__PURE__*/React.createElement("span", {
+    className: "sl-button__icon"
+  }, iconRight) : null;
+  const inner = /*#__PURE__*/React.createElement(React.Fragment, null, iconLeftNode, children, iconRightNode);
+  if (Tag === "button") {
+    return /*#__PURE__*/React.createElement("button", {
+      className: classes.join(" "),
+      type: "button",
+      disabled: disabled,
+      ...rest
+    }, inner);
+  }
+  if (disabled) {
+    return /*#__PURE__*/React.createElement("button", {
+      className: classes.join(" "),
+      type: "button",
+      disabled: true,
+      id: rest.id,
+      title: rest.title,
+      "aria-label": rest["aria-label"],
+      "aria-labelledby": rest["aria-labelledby"],
+      "aria-describedby": rest["aria-describedby"]
+    }, inner);
+  }
+  return /*#__PURE__*/React.createElement(Tag, {
+    className: classes.join(" "),
     href: href,
-    style: st,
-    ...handlers,
-    ...rest
-  }, inner);
-  return /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    disabled: disabled,
-    style: st,
-    ...handlers,
     ...rest
   }, inner);
 }
@@ -147,67 +64,36 @@ __ds_scope.Button=Button;__ds_ns.Button=Button;
 
 // components/core/Card.jsx
 try { (() => {
-/* Hairline square panel. Optional mono header rail and corner index. */
+const TONES = ["paper", "flat", "carbon", "red"];
+
+/* Hairline square panel. Optional mono header rail and corner index. Styling lives in Card.css. */
 function Card({
   label,
   index,
-  children,
   tone = "paper",
-  pad = "var(--card-pad)",
   hoverable,
+  flush,
+  className,
+  children,
   style,
   ...rest
 }) {
-  const [over, setOver] = React.useState(false);
-  const tones = {
-    paper: {
-      background: "var(--surface-card)",
-      color: "var(--text-body)"
-    },
-    flat: {
-      background: "transparent",
-      color: "var(--text-body)"
-    },
-    carbon: {
-      background: "var(--carbon)",
-      color: "var(--paper)"
-    },
-    red: {
-      background: "var(--red)",
-      color: "var(--paper)"
-    }
-  };
+  const t = TONES.includes(tone) ? tone : "paper";
+  const classes = ["sl-card", `sl-card--${t}`];
+  if (hoverable) classes.push("sl-card--hoverable");
+  if (flush) classes.push("sl-card--flush");
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("div", {
-    onMouseEnter: () => setOver(true),
-    onMouseLeave: () => setOver(false),
-    style: {
-      border: "1px solid var(--rule)",
-      borderRadius: 0,
-      transition: "var(--transition-control)",
-      ...tones[tone],
-      ...(hoverable && over ? {
-        background: tone === "carbon" ? "var(--carbon-3)" : "var(--paper-2)"
-      } : null),
-      ...style
-    },
+    className: classes.join(" "),
     ...rest
   }, (label || index) && /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      justifyContent: "space-between",
-      gap: 12,
-      padding: "7px 12px",
-      borderBottom: "1px solid var(--rule-soft)",
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      opacity: 0.85
-    }
-  }, /*#__PURE__*/React.createElement("span", null, label), /*#__PURE__*/React.createElement("span", null, index)), /*#__PURE__*/React.createElement("div", {
-    style: {
-      padding: pad
-    }
+    className: "sl-card__header"
+  }, label && /*#__PURE__*/React.createElement("span", {
+    className: "sl-card__label"
+  }, label), index && /*#__PURE__*/React.createElement("span", {
+    className: "sl-card__index"
+  }, index)), /*#__PURE__*/React.createElement("div", {
+    className: "sl-card__body"
   }, children));
 }
 __ds_scope.Card=Card;__ds_ns.Card=Card;
@@ -215,212 +101,87 @@ __ds_scope.Card=Card;__ds_ns.Card=Card;
 
 // components/core/IconButton.jsx
 try { (() => {
-const {
-  Icon
-} = __ds_scope;
+const VARIANTS = ["primary", "accent", "solid", "secondary", "ghost"];
+const SIZES = ["sm", "md", "lg"];
 
-/* Square icon button. Same chassis as Button, 1:1 footprint. */
+/* Square icon button. Same chassis as Button, 1:1 footprint. Styling lives in IconButton.css. */
 function IconButton({
   icon,
   label,
   variant = "secondary",
   size = "md",
+  className,
   disabled,
   style,
   ...rest
 }) {
-  const dim = size === "sm" ? 28 : size === "lg" ? 46 : 36;
-  const [over, setOver] = React.useState(false);
-  const variants = {
-    primary: {
-      background: "var(--carbon)",
-      color: "var(--paper)",
-      borderColor: "var(--carbon)"
-    },
-    accent: {
-      background: "var(--red)",
-      color: "var(--paper)",
-      borderColor: "var(--red)"
-    },
-    solid: {
-      background: "var(--carbon)",
-      color: "var(--paper)",
-      borderColor: "var(--carbon)"
-    },
-    secondary: {
-      background: "transparent",
-      color: "var(--text-body)",
-      borderColor: "var(--rule)"
-    },
-    ghost: {
-      background: "transparent",
-      color: "var(--text-muted)",
-      borderColor: "transparent"
-    }
-  };
-  const hovered = over && !disabled ? variant === "accent" ? {
-    background: "var(--red-dark)"
-  } : variant === "primary" ? {
-    background: "var(--carbon-3)"
-  } : variant === "ghost" ? {
-    color: "var(--red)"
-  } : {
-    background: "var(--carbon)",
-    color: "var(--surface)",
-    borderColor: "var(--carbon)"
-  } : null;
+  if (typeof icon === "string") throw new Error("IconButton: icon must be a React node; the CDN-loaded Icon is not shipped");
+  const v = VARIANTS.includes(variant) ? variant : "secondary";
+  const s = SIZES.includes(size) ? size : "md";
+  const classes = ["sl-icon-button", `sl-icon-button--${v}`, `sl-icon-button--${s}`];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("button", {
+    className: classes.join(" "),
     type: "button",
-    "aria-label": label,
-    title: label,
     disabled: disabled,
-    onMouseEnter: () => setOver(true),
-    onMouseLeave: () => setOver(false),
-    style: {
-      display: "inline-grid",
-      placeItems: "center",
-      width: dim,
-      height: dim,
-      border: "1px solid var(--rule)",
-      borderRadius: 0,
-      cursor: disabled ? "not-allowed" : "pointer",
-      opacity: disabled ? 0.38 : 1,
-      transition: "var(--transition-control)",
-      ...variants[variant],
-      ...hovered,
-      ...style
-    },
-    ...rest
-  }, typeof icon === "string" ? /*#__PURE__*/React.createElement(Icon, {
-    name: icon,
-    size: size === "sm" ? 13 : 16
-  }) : icon);
+    ...rest,
+    "aria-label": label
+  }, icon);
 }
 __ds_scope.IconButton=IconButton;__ds_ns.IconButton=IconButton;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/core/IconButton.jsx",error:String(e.message||e)});}
 
 // components/core/StatusBadge.jsx
 try { (() => {
-const STATES = {
-  live: {
-    label: "LIVE",
-    color: "var(--status-live)",
-    pulse: true
-  },
-  running: {
-    label: "RUNNING",
-    color: "var(--status-live)",
-    pulse: true
-  },
-  pass: {
-    label: "PASS",
-    color: "var(--status-pass)"
-  },
-  fail: {
-    label: "FAIL",
-    color: "var(--status-fail)"
-  },
-  warn: {
-    label: "DEGRADED",
-    color: "var(--status-warn)"
-  },
-  queued: {
-    label: "QUEUED",
-    color: "var(--status-idle)"
-  },
-  offline: {
-    label: "OFFLINE",
-    color: "var(--status-idle)"
-  }
-};
+const STATES = ["live", "running", "pass", "fail", "warn", "queued", "offline"];
+const PULSE = ["live", "running"];
 
-/* State, not decoration. Green appears ONLY through this component. */
+/* State, not decoration. Green appears ONLY through this component. Styling lives in StatusBadge.css. */
 function StatusBadge({
   state = "live",
   label,
   showDot = true,
+  className,
   style,
   ...rest
 }) {
-  const s = STATES[state] || STATES.live;
+  const s = STATES.includes(state) ? state : "live";
+  const classes = ["sl-status", `sl-status--${s}`];
+  if (PULSE.includes(s)) classes.push("sl-status--pulse");
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("span", {
-    style: {
-      display: "inline-flex",
-      alignItems: "center",
-      gap: 6,
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      color: "var(--text-body)",
-      ...style
-    },
+    className: classes.join(" "),
     ...rest
   }, showDot && /*#__PURE__*/React.createElement("span", {
-    style: {
-      width: "var(--dot-size)",
-      height: "var(--dot-size)",
-      borderRadius: "var(--radius-dot)",
-      background: s.color,
-      animation: s.pulse ? "f-blink var(--blink) steps(2,end) infinite" : "none"
-    }
-  }), /*#__PURE__*/React.createElement("span", null, label || s.label), /*#__PURE__*/React.createElement("style", null, "@keyframes f-blink{0%,60%{opacity:1}61%,100%{opacity:.25}}"));
+    className: "sl-status__dot"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "sl-status__label"
+  }, label));
 }
 __ds_scope.StatusBadge=StatusBadge;__ds_ns.StatusBadge=StatusBadge;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/core/StatusBadge.jsx",error:String(e.message||e)});}
 
 // components/core/Tag.jsx
 try { (() => {
-/* Machine-label tag: mono, caps, hairline box. Used for routes, quantizations, lines. */
+const TONES = ["default", "muted", "red", "carbon", "outlineRed"];
+const SIZES = ["sm", "md"];
+
+/* Machine-label tag: mono, caps, hairline box. Used for routes, quantizations, lines. Styling lives in Tag.css. */
 function Tag({
   children,
   tone = "default",
   size = "md",
+  className,
   style,
   ...rest
 }) {
-  const tones = {
-    default: {
-      color: "var(--text-body)",
-      borderColor: "var(--rule-soft)",
-      background: "transparent"
-    },
-    muted: {
-      color: "var(--text-muted)",
-      borderColor: "var(--rule-faint)",
-      background: "transparent"
-    },
-    red: {
-      color: "var(--paper)",
-      borderColor: "var(--red)",
-      background: "var(--red)"
-    },
-    carbon: {
-      color: "var(--surface)",
-      borderColor: "var(--carbon)",
-      background: "var(--carbon)"
-    },
-    outlineRed: {
-      color: "var(--red)",
-      borderColor: "var(--red)",
-      background: "transparent"
-    }
-  };
-  const pad = size === "sm" ? "2px 5px" : "3px 7px";
+  const t = TONES.includes(tone) ? tone : "default";
+  const s = SIZES.includes(size) ? size : "md";
+  const cls = t === "outlineRed" ? "outline-red" : t;
+  const classes = ["sl-tag", `sl-tag--${cls}`, `sl-tag--${s}`];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("span", {
-    style: {
-      display: "inline-block",
-      fontFamily: "var(--font-mono)",
-      fontSize: size === "sm" ? 10 : 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      lineHeight: 1.3,
-      padding: pad,
-      border: "1px solid",
-      borderRadius: 0,
-      ...tones[tone],
-      ...style
-    },
+    className: classes.join(" "),
     ...rest
   }, children);
 }
@@ -1090,79 +851,43 @@ __ds_scope.Tooltip=Tooltip;__ds_ns.Tooltip=Tooltip;
 
 // components/forms/Checkbox.jsx
 try { (() => {
-/* Square box, red fill, hard tick. Inspection-form logic. */
+/* Square box, red fill, hard square tick. Inspection-form logic. */
 function Checkbox({
   label,
+  hint,
   checked,
   defaultChecked,
   onChange,
   disabled,
-  hint,
+  className,
   style,
   ...rest
 }) {
-  const [inner, setInner] = React.useState(!!defaultChecked);
-  const on = checked === undefined ? inner : checked;
-  const toggle = () => {
-    if (disabled) return;
-    if (checked === undefined) setInner(!on);
-    onChange && onChange(!on);
-  };
+  const classes = ["sl-checkbox"];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("label", {
-    onClick: toggle,
-    style: {
-      display: "inline-flex",
-      gap: 10,
-      alignItems: "flex-start",
-      cursor: disabled ? "not-allowed" : "pointer",
-      opacity: disabled ? 0.4 : 1,
-      ...style
-    },
+    className: classes.join(" ")
+  }, /*#__PURE__*/React.createElement("input", {
+    className: "sl-checkbox__input",
+    type: "checkbox",
+    disabled: disabled,
+    checked: checked,
+    defaultChecked: checked === undefined ? defaultChecked : undefined,
+    onChange: e => onChange?.(e.currentTarget.checked),
     ...rest
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      width: 16,
-      height: 16,
-      flex: "0 0 auto",
-      marginTop: 1,
-      border: "1.5px solid var(--rule)",
-      background: on ? "var(--red)" : "var(--surface-raised)",
-      display: "grid",
-      placeItems: "center",
-      transition: "var(--transition-control)"
-    }
-  }, on && /*#__PURE__*/React.createElement("span", {
-    style: {
-      width: 8,
-      height: 8,
-      background: "var(--paper)"
-    }
-  })), /*#__PURE__*/React.createElement("span", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 2
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 12,
-      letterSpacing: "var(--track-mono)",
-      color: "var(--text-body)"
-    }
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "sl-checkbox__label"
   }, label), hint && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      color: "var(--text-faint)"
-    }
-  }, hint)));
+    className: "sl-checkbox__hint"
+  }, hint));
 }
 __ds_scope.Checkbox=Checkbox;__ds_ns.Checkbox=Checkbox;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/forms/Checkbox.jsx",error:String(e.message||e)});}
 
 // components/forms/Input.jsx
 try { (() => {
+const SIZES = ["sm", "md", "lg"];
+
 /* Field label sits above in mono caps; the input itself is a hairline box, no radius. */
 function Input({
   label,
@@ -1171,76 +896,41 @@ function Input({
   prefix,
   suffix,
   size = "md",
+  className,
   style,
-  wrapStyle,
+  id: explicitId,
+  "aria-invalid": ariaInvalid,
+  "aria-describedby": ariaDescribedBy,
   ...rest
 }) {
-  const [focus, setFocus] = React.useState(false);
-  const h = size === "sm" ? "var(--control-h-sm)" : size === "lg" ? "var(--control-h-lg)" : "var(--control-h)";
+  const generatedId = React.useId();
+  const id = explicitId ?? generatedId;
+  const hintId = error || hint ? `${id}-message` : undefined;
+  const describedBy = [ariaDescribedBy, hintId].filter(Boolean).join(" ") || undefined;
+  const s = SIZES.includes(size) ? size : "md";
+  const classes = ["sl-field", `sl-field--${s}`];
+  if (error) classes.push("sl-field--invalid");
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("label", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 6,
-      ...wrapStyle
-    }
+    className: classes.join(" "),
+    htmlFor: id
   }, label && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      letterSpacing: "normal",
-      textTransform: "none",
-      color: "var(--text-muted)"
-    }
+    className: "sl-field__label"
   }, label), /*#__PURE__*/React.createElement("span", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      height: h,
-      background: "var(--surface-raised)",
-      border: `1px solid ${error ? "var(--red)" : focus ? "var(--carbon)" : "var(--rule-soft)"}`,
-      boxShadow: focus ? "inset 0 0 0 1px var(--carbon)" : "none"
-    }
+    className: "sl-field__control"
   }, prefix && /*#__PURE__*/React.createElement("span", {
-    style: {
-      padding: "0 8px",
-      fontFamily: "var(--font-text)",
-      fontSize: 12,
-      color: "var(--text-faint)"
-    }
+    className: "sl-field__prefix"
   }, prefix), /*#__PURE__*/React.createElement("input", {
-    onFocus: () => setFocus(true),
-    onBlur: () => setFocus(false),
-    style: {
-      flex: 1,
-      minWidth: 0,
-      height: "100%",
-      padding: "0 10px",
-      border: 0,
-      outline: "none",
-      background: "transparent",
-      color: "var(--text-body)",
-      fontFamily: "var(--font-text)",
-      fontSize: 13,
-      letterSpacing: "var(--track-mono)",
-      ...style
-    },
-    ...rest
+    className: "sl-field__input",
+    id: id,
+    ...rest,
+    "aria-invalid": error ? true : ariaInvalid,
+    "aria-describedby": describedBy
   }), suffix && /*#__PURE__*/React.createElement("span", {
-    style: {
-      padding: "0 8px",
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      letterSpacing: "normal",
-      textTransform: "none",
-      color: "var(--text-faint)"
-    }
-  }, suffix)), (hint || error) && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      color: error ? "var(--red)" : "var(--text-faint)"
-    }
+    className: "sl-field__suffix"
+  }, suffix)), (error || hint) && /*#__PURE__*/React.createElement("span", {
+    className: "sl-field__message",
+    id: hintId
   }, error || hint));
 }
 __ds_scope.Input=Input;__ds_ns.Input=Input;
@@ -1248,7 +938,7 @@ __ds_scope.Input=Input;__ds_ns.Input=Input;
 
 // components/forms/Radio.jsx
 try { (() => {
-/* Radio group. Square dots — the system has no circles except status LEDs. */
+/* Radio group. Square markers — the system has no circles except status LEDs. */
 function Radio({
   name,
   options = [],
@@ -1257,60 +947,36 @@ function Radio({
   onChange,
   direction = "column",
   disabled,
+  className,
   style,
   ...rest
 }) {
-  const [inner, setInner] = React.useState(defaultValue);
-  const sel = value === undefined ? inner : value;
+  const sel = value === undefined ? defaultValue : value;
+  const classes = ["sl-radio"];
+  if (direction === "row") classes.push("sl-radio--row");
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("div", {
-    role: "radiogroup",
-    style: {
-      display: "flex",
-      flexDirection: direction,
-      gap: direction === "row" ? 20 : 10,
-      ...style
-    },
-    ...rest
+    className: classes.join(" "),
+    ...rest,
+    role: "radiogroup"
   }, options.map(o => {
     const v = typeof o === "string" ? o : o.value;
     const l = typeof o === "string" ? o : o.label;
     const on = sel === v;
     return /*#__PURE__*/React.createElement("label", {
       key: v,
-      onClick: () => {
-        if (disabled) return;
-        if (value === undefined) setInner(v);
-        onChange && onChange(v);
-      },
-      style: {
-        display: "inline-flex",
-        gap: 10,
-        alignItems: "center",
-        cursor: disabled ? "not-allowed" : "pointer",
-        opacity: disabled ? 0.4 : 1
-      }
-    }, /*#__PURE__*/React.createElement("span", {
-      style: {
-        width: 16,
-        height: 16,
-        flex: "0 0 auto",
-        border: "1.5px solid var(--rule)",
-        background: "var(--surface-raised)",
-        display: "grid",
-        placeItems: "center"
-      }
-    }, on && /*#__PURE__*/React.createElement("span", {
-      style: {
-        width: 8,
-        height: 8,
-        background: "var(--red)"
-      }
-    })), /*#__PURE__*/React.createElement("span", {
-      style: {
-        fontFamily: "var(--font-mono)",
-        fontSize: 12,
-        color: "var(--text-body)"
-      }
+      className: "sl-radio__option"
+    }, /*#__PURE__*/React.createElement("input", {
+      className: "sl-radio__input",
+      type: "radio",
+      name: name,
+      value: v,
+      disabled: disabled,
+      checked: value === undefined ? undefined : on,
+      defaultChecked: value === undefined ? on : undefined,
+      onChange: e => onChange?.(e.currentTarget.value)
+    }), /*#__PURE__*/React.createElement("span", {
+      className: "sl-radio__label"
     }, l));
   }));
 }
@@ -1319,51 +985,34 @@ __ds_scope.Radio=Radio;__ds_ns.Radio=Radio;
 
 // components/forms/Select.jsx
 try { (() => {
+const SIZES = ["sm", "md", "lg"];
+
+/* Native select in the sl-field chassis; the chevron is CSS-drawn, not a glyph. */
 function Select({
   label,
   options = [],
   hint,
   size = "md",
+  className,
   style,
-  wrapStyle,
+  id: explicitId,
   ...rest
 }) {
-  const h = size === "sm" ? "var(--control-h-sm)" : size === "lg" ? "var(--control-h-lg)" : "var(--control-h)";
+  const generatedId = React.useId();
+  const id = explicitId ?? generatedId;
+  const s = SIZES.includes(size) ? size : "md";
+  const classes = ["sl-field", `sl-field--${s}`];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("label", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 6,
-      ...wrapStyle
-    }
+    className: classes.join(" "),
+    htmlFor: id
   }, label && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      letterSpacing: "normal",
-      textTransform: "none",
-      color: "var(--text-muted)"
-    }
+    className: "sl-field__label"
   }, label), /*#__PURE__*/React.createElement("span", {
-    style: {
-      position: "relative",
-      display: "block"
-    }
+    className: "sl-field__control"
   }, /*#__PURE__*/React.createElement("select", {
-    style: {
-      appearance: "none",
-      width: "100%",
-      height: h,
-      padding: "0 30px 0 10px",
-      background: "var(--surface-raised)",
-      border: "1px solid var(--rule-soft)",
-      borderRadius: 0,
-      color: "var(--text-body)",
-      fontFamily: "var(--font-text)",
-      fontSize: 13,
-      cursor: "pointer",
-      ...style
-    },
+    className: "sl-field__input",
+    id: id,
     ...rest
   }, options.map(o => {
     const v = typeof o === "string" ? o : o.value;
@@ -1373,22 +1022,10 @@ function Select({
       value: v
     }, l);
   })), /*#__PURE__*/React.createElement("span", {
-    style: {
-      position: "absolute",
-      right: 10,
-      top: "50%",
-      transform: "translateY(-50%)",
-      pointerEvents: "none",
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      color: "var(--text-muted)"
-    }
-  }, "▾")), hint && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-text)",
-      fontSize: 11,
-      color: "var(--text-faint)"
-    }
+    className: "sl-field__chevron",
+    "aria-hidden": "true"
+  })), hint && /*#__PURE__*/React.createElement("span", {
+    className: "sl-field__message"
   }, hint));
 }
 __ds_scope.Select=Select;__ds_ns.Select=Select;
@@ -1396,63 +1033,37 @@ __ds_scope.Select=Select;__ds_ns.Select=Select;
 
 // components/forms/Switch.jsx
 try { (() => {
-/* Industrial rocker switch: square travel, ON/OFF legend, no easing bounce. */
+/* Industrial rocker switch: square travel, no bounce, no legend. */
 function Switch({
   checked,
   defaultChecked,
   onChange,
   label,
-  legend = true,
   disabled,
+  className,
   style,
   ...rest
 }) {
-  const [inner, setInner] = React.useState(!!defaultChecked);
-  const on = checked === undefined ? inner : checked;
-  const toggle = () => {
-    if (disabled) return;
-    if (checked === undefined) setInner(!on);
-    onChange && onChange(!on);
-  };
+  const classes = ["sl-switch"];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("label", {
-    onClick: toggle,
-    style: {
-      display: "inline-flex",
-      alignItems: "center",
-      gap: 10,
-      cursor: disabled ? "not-allowed" : "pointer",
-      opacity: disabled ? 0.4 : 1,
-      ...style
-    },
-    ...rest
+    className: classes.join(" ")
+  }, /*#__PURE__*/React.createElement("input", {
+    className: "sl-switch__input",
+    disabled: disabled,
+    checked: checked,
+    defaultChecked: checked === undefined ? defaultChecked : undefined,
+    onChange: e => onChange?.(e.currentTarget.checked),
+    ...rest,
+    type: "checkbox",
+    role: "switch"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "sl-switch__track"
   }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      position: "relative",
-      width: 44,
-      height: 22,
-      border: "1px solid var(--rule)",
-      background: on ? "var(--carbon)" : "var(--paper-3)",
-      transition: "background-color var(--dur-fast) var(--ease-mech)"
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      position: "absolute",
-      top: 2,
-      left: on ? 24 : 2,
-      width: 16,
-      height: 16,
-      background: on ? "var(--paper)" : "var(--carbon)",
-      transition: "left var(--dur-fast) var(--ease-mech)"
-    }
-  })), (label || legend) && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      color: "var(--text-body)"
-    }
-  }, label || (on ? "ON" : "OFF")));
+    className: "sl-switch__thumb"
+  })), label && /*#__PURE__*/React.createElement("span", {
+    className: "sl-switch__label"
+  }, label));
 }
 __ds_scope.Switch=Switch;__ds_ns.Switch=Switch;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/forms/Switch.jsx",error:String(e.message||e)});}
@@ -1586,124 +1197,125 @@ function SectionMarker({
   title,
   meta,
   rule = "heavy",
+  className,
   style,
   ...rest
 }) {
+  const r = rule === "hair" ? "hair" : "heavy";
+  const classes = ["sl-section-marker", `sl-section-marker--${r}`];
+  if (className) classes.push(className);
   return /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 10,
-      ...style
-    },
+    className: classes.join(" "),
     ...rest
   }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      borderTop: rule === "heavy" ? "var(--border-heavy) solid var(--rule)" : "1px solid var(--rule)"
-    }
+    className: "sl-section-marker__rule"
   }), /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "baseline",
-      justifyContent: "space-between",
-      gap: 24,
-      flexWrap: "wrap"
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "baseline",
-      gap: 16
-    }
+    className: "sl-section-marker__head"
   }, number && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 12,
-      letterSpacing: "var(--track-label)",
-      color: "var(--red)"
-    }
+    className: "sl-section-marker__number"
   }, "§", number), /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-display)",
-      fontWeight: 800,
-      fontStretch: "68%",
-      textTransform: "uppercase",
-      letterSpacing: "-0.01em",
-      lineHeight: 0.9,
-      fontSize: 34
-    }
+    className: "sl-section-marker__title"
   }, title)), meta && /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: "var(--font-mono)",
-      fontSize: 11,
-      letterSpacing: "var(--track-label)",
-      textTransform: "uppercase",
-      color: "var(--text-muted)"
-    }
-  }, meta)));
+    className: "sl-section-marker__meta"
+  }, meta));
 }
 __ds_scope.SectionMarker=SectionMarker;__ds_ns.SectionMarker=SectionMarker;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/navigation/SectionMarker.jsx",error:String(e.message||e)});}
 
 // components/navigation/Tabs.jsx
 try { (() => {
-/* Numbered tabs — 01 / 02 / 03. Active tab is carbon-underlined, mono caps. */
+"use client";
+
 function Tabs({
   tabs = [],
   value,
   defaultValue,
   onChange,
   numbered = true,
+  renderPanel,
+  className,
   style,
+  "aria-label": ariaLabel,
+  "aria-labelledby": ariaLabelledBy,
   ...rest
 }) {
-  const first = typeof tabs[0] === "string" ? tabs[0] : tabs[0] && tabs[0].value;
-  const [inner, setInner] = React.useState(defaultValue || first);
-  const sel = value === undefined ? inner : value;
-  return /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      borderBottom: "1px solid var(--rule)",
-      gap: 0,
-      ...style
-    },
-    ...rest
-  }, tabs.map((t, i) => {
-    const v = typeof t === "string" ? t : t.value;
-    const l = typeof t === "string" ? t : t.label;
-    const on = sel === v;
+  const id = React.useId();
+  const items = tabs.map(tab => typeof tab === "string" ? {
+    value: tab,
+    label: tab
+  } : tab);
+  const [inner, setInner] = React.useState(defaultValue ?? items[0]?.value);
+  const [focused, setFocused] = React.useState();
+  const selected = value === undefined ? inner : value;
+  const active = items.some(tab => tab.value === selected) ? selected : items[0]?.value;
+  const tabbable = items.some(tab => tab.value === focused) ? focused : active;
+  const classes = ["sl-tabs"];
+  if (className) classes.push(className);
+  function handleKeyDown(event) {
+    const buttons = Array.from(event.currentTarget.children);
+    const index = buttons.indexOf(event.target);
+    if (index < 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    let next;
+    switch (event.key) {
+      case "ArrowRight":
+        next = (index + 1) % buttons.length;
+        break;
+      case "ArrowLeft":
+        next = (index + buttons.length - 1) % buttons.length;
+        break;
+      case "Home":
+        next = 0;
+        break;
+      case "End":
+        next = buttons.length - 1;
+        break;
+      default:
+        return;
+    }
+    event.preventDefault();
+    buttons[next].focus();
+  }
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
+    ...rest,
+    className: classes.join(" "),
+    role: renderPanel ? "tablist" : "group",
+    "aria-label": ariaLabel,
+    "aria-labelledby": ariaLabelledBy,
+    onKeyDown: renderPanel ? handleKeyDown : undefined,
+    onBlur: event => {
+      if (!event.currentTarget.contains(event.relatedTarget)) setFocused(undefined);
+    }
+  }, items.map((tab, index) => {
+    const on = active === tab.value;
     return /*#__PURE__*/React.createElement("button", {
-      key: v,
+      key: tab.value,
+      id: `${id}-tab-${index}`,
+      role: renderPanel ? "tab" : undefined,
+      "aria-selected": renderPanel ? on : undefined,
+      "aria-pressed": renderPanel ? undefined : on,
+      "aria-controls": renderPanel ? `${id}-panel-${index}` : undefined,
+      tabIndex: renderPanel ? tabbable === tab.value ? 0 : -1 : undefined,
+      className: on ? "sl-tab sl-tab--active" : "sl-tab",
       type: "button",
+      onFocus: () => setFocused(tab.value),
       onClick: () => {
-        if (value === undefined) setInner(v);
-        onChange && onChange(v);
-      },
-      style: {
-        appearance: "none",
-        border: 0,
-        borderBottom: on ? "3px solid var(--red)" : "3px solid transparent",
-        background: "transparent",
-        cursor: "pointer",
-        padding: "8px 16px 7px",
-        marginBottom: -1,
-        display: "inline-flex",
-        alignItems: "baseline",
-        gap: 8,
-        fontFamily: "var(--font-text)",
-        fontSize: 16,
-        letterSpacing: "normal",
-        textTransform: "none",
-        color: on ? "var(--text-body)" : "var(--text-muted)",
-        transition: "var(--transition-control)"
+        if (value === undefined) setInner(tab.value);
+        onChange?.(tab.value);
       }
     }, numbered && /*#__PURE__*/React.createElement("span", {
-      style: {
-        fontSize: 10,
-        color: on ? "var(--red)" : "var(--text-faint)"
-      }
-    }, String(i + 1).padStart(2, "0")), /*#__PURE__*/React.createElement("span", null, l));
-  }));
+      className: "sl-tab__number",
+      "aria-hidden": "true"
+    }, String(index + 1).padStart(2, "0")), /*#__PURE__*/React.createElement("span", {
+      className: "sl-tab__label"
+    }, tab.label));
+  })), renderPanel && items.map((tab, index) => /*#__PURE__*/React.createElement("div", {
+    key: tab.value,
+    id: `${id}-panel-${index}`,
+    role: "tabpanel",
+    "aria-labelledby": `${id}-tab-${index}`,
+    hidden: active !== tab.value,
+    tabIndex: 0
+  }, renderPanel(tab.value))));
 }
 __ds_scope.Tabs=Tabs;__ds_ns.Tabs=Tabs;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/navigation/Tabs.jsx",error:String(e.message||e)});}

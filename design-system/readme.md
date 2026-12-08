@@ -197,11 +197,15 @@ after changing a token file, run `npm run sync:manifest` to regenerate both list
 
 ## Components and consumption
 
-Link styles.css for the tokens and basic typography. Components under components/
-remain React primitives with their existing APIs. The generated _ds_bundle.js
-supports the included HTML specimens. Run `npm ci` and `npm run build` at the
-repository root after changing component sources; commit the regenerated bundle.
-Run `npm run check` to verify source hashes and load all exported components.
+Link styles.css for the tokens and basic typography. The components under
+components/core, components/forms and components/navigation are class-based React
+primitives: they render class names only, with no style attributes, and their
+styles live in `<Name>.css` next to each `<Name>.jsx`. The guideline cards link
+`dist/components.css`; run `npm run build:components` before opening a card. The
+generated _ds_bundle.js supports the included HTML specimens. Run `npm ci` and
+`npm run build` at the repository root after changing component sources; commit the
+regenerated bundle. Run `npm run check` to verify source hashes and load all
+exported components.
 
 The website kit provides a factual Polish example for the current research
 positioning. Historical industrial templates remain under _archive/ and are not

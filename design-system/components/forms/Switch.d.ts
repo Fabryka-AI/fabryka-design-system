@@ -1,12 +1,13 @@
-/** Industrial rocker switch with an ON/OFF legend. Square travel, no bounce. */
+import type * as React from "react";
+
+/** Industrial rocker switch. Square travel, no bounce. */
 export interface SwitchProps {
   checked?: boolean;
   defaultChecked?: boolean;
   onChange?: (next: boolean) => void;
-  /** Replaces the ON/OFF legend. */
-  label?: string;
-  legend?: boolean;
+  /** Optional legend rendered beside the track. */
+  label?: React.ReactNode;
   disabled?: boolean;
-  style?: React.CSSProperties;
+  className?: string;
 }
-export function Switch(props: SwitchProps): JSX.Element;
+export function Switch(props: SwitchProps): React.JSX.Element;

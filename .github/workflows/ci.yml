@@ -25,11 +25,34 @@ jobs:
       - name: Build tokens
         run: npm run build:tokens
 
+      - name: Build components
+        run: npm run build:components
+
       - name: Token tests
         run: npm run test:tokens
+
+      - name: Component tests
+        run: npm run test:components
 
       - name: Manifest and bundle check
         run: npm run check
 
       - name: Pack honesty check
         run: npm pack --dry-run
+
+  component-types:
+    name: Component types (React ${{ matrix.react }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        react: [18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.22.1"
+      - run: npm ci
+      - if: matrix.react == 18
+        run: npm install --no-save --package-lock=false @types/react@18
+      - run: npm run build:components
+      - run: npm run test:types

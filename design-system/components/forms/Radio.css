@@ -1,0 +1,54 @@
+/* Radio group with square markers. No circles outside status LEDs. Styling lives in this file. */
+.sl-radio {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sl-radio--row {
+  flex-direction: row;
+  gap: var(--space-4);
+}
+
+.sl-radio__option {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  cursor: pointer;
+}
+
+.sl-radio__input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: var(--space-4);
+  height: var(--space-4);
+  flex: 0 0 auto;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-0);
+  background: var(--surface-raised);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: var(--transition-control);
+}
+
+.sl-radio__input:checked {
+  background: var(--red);
+  box-shadow: inset 0 0 0 var(--space-1) var(--surface-raised);
+}
+
+.sl-radio__input:focus-visible {
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.sl-radio__option:has(.sl-radio__input[disabled]) {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}
+
+.sl-radio__label {
+  font-family: var(--family-mono);
+  font-size: var(--size-label);
+  color: var(--text-body);
+}

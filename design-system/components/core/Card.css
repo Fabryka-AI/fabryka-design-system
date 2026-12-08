@@ -1,0 +1,68 @@
+/* Hairline square panel. Optional mono header rail and corner index. Styling lives in this file. */
+.sl-card {
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-0);
+  transition: var(--transition-control);
+}
+
+.sl-card--paper {
+  background: var(--surface-card);
+  color: var(--text-body);
+}
+
+.sl-card--flat {
+  background: transparent;
+  color: var(--text-body);
+}
+
+.sl-card--carbon {
+  background: var(--carbon);
+  color: var(--paper);
+}
+
+.sl-card--red {
+  background: var(--red);
+  color: var(--paper);
+}
+
+.sl-card--hoverable {
+  cursor: pointer;
+}
+
+.sl-card--hoverable:hover {
+  background: var(--paper-2);
+}
+
+.sl-card--carbon.sl-card--hoverable:hover {
+  background: var(--carbon-3);
+}
+
+.sl-card__header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--rule-soft);
+  font-family: var(--family-mono);
+  font-size: var(--size-label);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+}
+
+.sl-card__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sl-card__index {
+  flex: 0 0 auto;
+}
+
+.sl-card__body {
+  padding: var(--card-pad);
+}
+
+.sl-card--flush .sl-card__body {
+  padding: 0;
+}

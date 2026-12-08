@@ -1,9 +1,14 @@
-/** 1:1 square icon button. Always give it a label — it becomes aria-label + title. */
-export interface IconButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  /** Lucide icon name or a node. */
-  icon: string | React.ReactNode;
+import type * as React from "react";
+
+/** 1:1 square icon button. Always give it a label — it becomes aria-label. */
+export interface IconButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, "style"> {
+  /** React node. The CDN-loaded Icon is not shipped. */
+  icon: React.ReactNode;
+  /** Required: becomes aria-label. */
   label: string;
-  variant?: "primary" | "solid" | "secondary" | "ghost";
+  /** primary = carbon, accent = furnace red, solid = carbon, secondary = hairline, ghost = bare. */
+  variant?: "primary" | "accent" | "solid" | "secondary" | "ghost";
   size?: "sm" | "md" | "lg";
+  className?: string;
 }
-export function IconButton(props: IconButtonProps): JSX.Element;
+export function IconButton(props: IconButtonProps): React.JSX.Element;

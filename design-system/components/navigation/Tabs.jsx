@@ -1,24 +1,69 @@
+"use client";
 import React from "react";
 
-/* Numbered tabs — 01 / 02 / 03. Active tab is carbon-underlined, mono caps. */
-export function Tabs({ tabs = [], value, defaultValue, onChange, numbered = true, style, ...rest }) {
-  const first = typeof tabs[0] === "string" ? tabs[0] : tabs[0] && tabs[0].value;
-  const [inner, setInner] = React.useState(defaultValue || first);
-  const sel = value === undefined ? inner : value;
+export function Tabs({
+  tabs = [], value, defaultValue, onChange, numbered = true, renderPanel,
+  className, style, "aria-label": ariaLabel, "aria-labelledby": ariaLabelledBy, ...rest
+}) {
+  const id = React.useId();
+  const items = tabs.map((tab) => typeof tab === "string" ? { value: tab, label: tab } : tab);
+  const [inner, setInner] = React.useState(defaultValue ?? items[0]?.value);
+  const [focused, setFocused] = React.useState();
+  const selected = value === undefined ? inner : value;
+  const active = items.some((tab) => tab.value === selected) ? selected : items[0]?.value;
+  const tabbable = items.some((tab) => tab.value === focused) ? focused : active;
+  const classes = ["sl-tabs"];
+  if (className) classes.push(className);
+
+  function handleKeyDown(event) {
+    const buttons = Array.from(event.currentTarget.children);
+    const index = buttons.indexOf(event.target);
+    if (index < 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+
+    let next;
+    switch (event.key) {
+      case "ArrowRight": next = (index + 1) % buttons.length; break;
+      case "ArrowLeft": next = (index + buttons.length - 1) % buttons.length; break;
+      case "Home": next = 0; break;
+      case "End": next = buttons.length - 1; break;
+      default: return;
+    }
+    event.preventDefault();
+    buttons[next].focus();
+  }
+
   return (
-    <div style={{ display: "flex", borderBottom: "1px solid var(--rule)", gap: 0, ...style }} {...rest}>
-      {tabs.map((t, i) => {
-        const v = typeof t === "string" ? t : t.value;
-        const l = typeof t === "string" ? t : t.label;
-        const on = sel === v;
-        return (
-          <button key={v} type="button" onClick={() => { if (value === undefined) setInner(v); onChange && onChange(v); }}
-            style={{ appearance: "none", border: 0, borderBottom: on ? "3px solid var(--red)" : "3px solid transparent", background: "transparent", cursor: "pointer", padding: "8px 16px 7px", marginBottom: -1, display: "inline-flex", alignItems: "baseline", gap: 8, fontFamily: "var(--font-text)", fontSize: 16, letterSpacing: "normal", textTransform: "none", color: on ? "var(--text-body)" : "var(--text-muted)", transition: "var(--transition-control)" }}>
-            {numbered && <span style={{ fontSize: 10, color: on ? "var(--red)" : "var(--text-faint)" }}>{String(i + 1).padStart(2, "0")}</span>}
-            <span>{l}</span>
-          </button>
-        );
-      })}
-    </div>
+    <>
+      <div {...rest} className={classes.join(" ")} role={renderPanel ? "tablist" : "group"}
+        aria-label={ariaLabel} aria-labelledby={ariaLabelledBy} onKeyDown={renderPanel ? handleKeyDown : undefined}
+        onBlur={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget)) setFocused(undefined);
+        }}>
+        {items.map((tab, index) => {
+          const on = active === tab.value;
+          return (
+            <button key={tab.value} id={`${id}-tab-${index}`} role={renderPanel ? "tab" : undefined} aria-selected={renderPanel ? on : undefined}
+              aria-pressed={renderPanel ? undefined : on}
+              aria-controls={renderPanel ? `${id}-panel-${index}` : undefined}
+              tabIndex={renderPanel ? (tabbable === tab.value ? 0 : -1) : undefined}
+              className={on ? "sl-tab sl-tab--active" : "sl-tab"} type="button"
+              onFocus={() => setFocused(tab.value)}
+              onClick={() => {
+                if (value === undefined) setInner(tab.value);
+                onChange?.(tab.value);
+              }}>
+              {numbered && <span className="sl-tab__number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>}
+              <span className="sl-tab__label">{tab.label}</span>
+            </button>
+          );
+        })}
+      </div>
+      {renderPanel && items.map((tab, index) => (
+        <div key={tab.value} id={`${id}-panel-${index}`} role="tabpanel"
+          aria-labelledby={`${id}-tab-${index}`} hidden={active !== tab.value} tabIndex={0}>
+          {renderPanel(tab.value)}
+        </div>
+      ))}
+    </>
   );
 }

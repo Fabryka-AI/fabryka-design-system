@@ -1,0 +1,46 @@
+/* State, not decoration. Green appears ONLY through this component. Styling lives in this file. */
+@keyframes sl-blink { 0%, 60% { opacity: 1 } 61%, 100% { opacity: var(--opacity-band) } }
+
+.sl-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--family-mono);
+  font-size: var(--size-label);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--text-body);
+}
+
+.sl-status__dot {
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: var(--radius-dot);
+  background: var(--status-idle);
+  flex: 0 0 auto;
+}
+
+.sl-status--live .sl-status__dot,
+.sl-status--running .sl-status__dot {
+  background: var(--status-live);
+}
+
+.sl-status--pass .sl-status__dot {
+  background: var(--status-pass);
+}
+
+.sl-status--fail .sl-status__dot {
+  background: var(--status-fail);
+}
+
+.sl-status--warn .sl-status__dot {
+  background: var(--status-warn);
+}
+
+.sl-status__label {
+  white-space: nowrap;
+}
+
+.sl-status--pulse .sl-status__dot {
+  animation: sl-blink var(--blink) steps(2, end) infinite;
+}

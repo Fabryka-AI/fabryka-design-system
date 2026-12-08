@@ -1,7 +1,7 @@
 {
   "name": "@fabryka-ai/design-system",
   "description": "Fabryka AI design tokens, brand assets and CSS-driven React components",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "license": "PolyForm-Noncommercial-1.0.0",
   "author": "Fabryka AI",
   "type": "commonjs",

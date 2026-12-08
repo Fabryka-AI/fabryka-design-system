@@ -1,3 +1,5 @@
+import type * as React from "react";
+
 /** Machine-label tag for routes, quantizations, lines, model families. */
 export interface TagProps extends Omit<React.HTMLAttributes<HTMLElement>, "style"> {
   children?: React.ReactNode;
@@ -5,4 +7,4 @@ export interface TagProps extends Omit<React.HTMLAttributes<HTMLElement>, "style
   size?: "sm" | "md";
   className?: string;
 }
-export function Tag(props: TagProps): JSX.Element;
+export function Tag(props: TagProps): React.JSX.Element;

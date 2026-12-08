@@ -1,3 +1,5 @@
+import type * as React from "react";
+
 /** 1:1 square icon button. Always give it a label — it becomes aria-label. */
 export interface IconButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, "style"> {
   /** React node. The CDN-loaded Icon is not shipped. */
@@ -9,4 +11,4 @@ export interface IconButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLBut
   size?: "sm" | "md" | "lg";
   className?: string;
 }
-export function IconButton(props: IconButtonProps): JSX.Element;
+export function IconButton(props: IconButtonProps): React.JSX.Element;

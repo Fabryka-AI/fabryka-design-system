@@ -1,3 +1,5 @@
+import type * as React from "react";
+
 /** Section head: heavy rule + section number + condensed caps title + meta. */
 export interface SectionMarkerProps {
   /** Rendered as "§02" with a red section sign. */
@@ -8,4 +10,4 @@ export interface SectionMarkerProps {
   rule?: "heavy" | "hair";
   className?: string;
 }
-export function SectionMarker(props: SectionMarkerProps): JSX.Element;
+export function SectionMarker(props: SectionMarkerProps): React.JSX.Element;

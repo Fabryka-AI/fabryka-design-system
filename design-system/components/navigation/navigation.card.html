@@ -9,9 +9,9 @@
 <body><div id="root"></div>
 <script type="text/babel">
 const { Tabs, SectionMarker } = window.FabrykaDesignSystem_ec938d;
-function Demo(){const [v,setV]=React.useState("Production");return(<div style={{display:"flex",flexDirection:"column",gap:22}}>
-<Tabs tabs={["Production","Laboratory","CodeSOTA"]} value={v} onChange={setV} />
-<SectionMarker number="02" title={v} meta="Warsaw / 2026" />
+function Demo(){return(<div style={{display:"flex",flexDirection:"column",gap:22}}>
+<Tabs tabs={["Production","Laboratory","CodeSOTA"]} aria-label="Environment"
+  renderPanel={(value) => <SectionMarker number="02" title={value} meta="Warsaw / 2026" />} />
 <SectionMarker number="03" title="Measurement" meta="12 models · 4 suites" rule="hair" />
 </div>);}
 ReactDOM.createRoot(document.getElementById("root")).render(<Demo/>);

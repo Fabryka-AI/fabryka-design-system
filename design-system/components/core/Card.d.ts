@@ -1,3 +1,5 @@
+import type * as React from "react";
+
 /** Hairline square panel with an optional mono header rail and corner index. */
 export interface CardProps extends Omit<React.HTMLAttributes<HTMLElement>, "style"> {
   /** Left-hand rail label, mono caps. */
@@ -12,4 +14,4 @@ export interface CardProps extends Omit<React.HTMLAttributes<HTMLElement>, "styl
   children?: React.ReactNode;
   className?: string;
 }
-export function Card(props: CardProps): JSX.Element;
+export function Card(props: CardProps): React.JSX.Element;

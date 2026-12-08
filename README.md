@@ -66,6 +66,7 @@ always supplied by the application.
 npm run build:tokens     # regenerate dist/tokens.css and dist/tokens.scoped.css
 npm run test:tokens      # node:test — build, hygiene and contrast gates
 npm run build:components # compile the twelve components and regenerate dist/components.css
+npm run test:types       # TypeScript checks of public component imports
 npm run test:components  # node:test — rendering, exports map and hygiene gates
 npm run sync:manifest    # regenerate design-system/_ds_manifest.json and _adherence.oxlintrc.json
 npm run build            # regenerate design-system/_ds_bundle.js after changing component sources

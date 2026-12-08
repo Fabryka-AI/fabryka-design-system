@@ -50,6 +50,7 @@
     "build:tokens": "node scripts/build-tokens.mjs",
     "test:tokens": "node --test scripts/*.test.mjs",
     "build:components": "node scripts/build-components.mjs",
+    "test:types": "tsc --noEmit --strict --skipLibCheck false --jsx react-jsx --module NodeNext scripts/components.types.tsx",
     "test:components": "node --test scripts/components.test.mjs",
     "sync:manifest": "node scripts/sync-manifest.mjs",
     "prepack": "node scripts/build-tokens.mjs && node scripts/build-components.mjs"
@@ -64,7 +65,9 @@
     "@babel/core": "^8.0.6",
     "@babel/plugin-transform-react-jsx": "^8.0.1",
     "@changesets/cli": "^3.1.0",
+    "@types/react": "^19.3.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "typescript": "^5.9.3"
   }
 }

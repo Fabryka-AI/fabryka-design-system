@@ -17,5 +17,10 @@ export function Button({ variant = "primary", size = "md", disabled, block, href
   if (Tag === "button") {
     return <button className={classes.join(" ")} type="button" disabled={disabled} {...rest}>{inner}</button>;
   }
-  return <Tag className={classes.join(" ")} href={href} aria-disabled={disabled ? "true" : undefined} {...rest}>{inner}</Tag>;
+  if (disabled) {
+    return <button className={classes.join(" ")} type="button" disabled
+      id={rest.id} title={rest.title} aria-label={rest["aria-label"]}
+      aria-labelledby={rest["aria-labelledby"]} aria-describedby={rest["aria-describedby"]}>{inner}</button>;
+  }
+  return <Tag className={classes.join(" ")} href={href} {...rest}>{inner}</Tag>;
 }

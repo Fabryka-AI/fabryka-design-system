@@ -1,3 +1,5 @@
+import type * as React from "react";
+
 /** Square inspection checkbox — red fill, hard square tick. */
 export interface CheckboxProps {
   label: React.ReactNode;
@@ -8,4 +10,4 @@ export interface CheckboxProps {
   hint?: React.ReactNode;
   className?: string;
 }
-export function Checkbox(props: CheckboxProps): JSX.Element;
+export function Checkbox(props: CheckboxProps): React.JSX.Element;

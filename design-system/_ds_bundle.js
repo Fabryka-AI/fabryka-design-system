@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"1ab2899c117d","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"67ab16fdfb7e","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"8078eb9d25db","components/forms/Input.jsx":"f4681cbe3412","components/forms/Radio.jsx":"ddcd69755952","components/forms/Select.jsx":"43ee15b556b9","components/forms/Switch.jsx":"2508a525a201","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"2dd355299d73","components/navigation/Tabs.jsx":"789a787c13b2","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"c8a5a996de48","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"67ab16fdfb7e","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"8078eb9d25db","components/forms/Input.jsx":"2acda3bc49e6","components/forms/Radio.jsx":"ddcd69755952","components/forms/Select.jsx":"301a82470192","components/forms/Switch.jsx":"2508a525a201","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"2dd355299d73","components/navigation/Tabs.jsx":"d24ad2ffd351","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
 (()=>{const __ds_ns=(window.FabrykaDesignSystem_ec938d=window.FabrykaDesignSystem_ec938d||{});const __ds_scope={};__ds_ns.__errors=[];
 // components/core/Button.jsx
 try { (() => {
@@ -41,10 +41,21 @@ function Button({
       ...rest
     }, inner);
   }
+  if (disabled) {
+    return /*#__PURE__*/React.createElement("button", {
+      className: classes.join(" "),
+      type: "button",
+      disabled: true,
+      id: rest.id,
+      title: rest.title,
+      "aria-label": rest["aria-label"],
+      "aria-labelledby": rest["aria-labelledby"],
+      "aria-describedby": rest["aria-describedby"]
+    }, inner);
+  }
   return /*#__PURE__*/React.createElement(Tag, {
     className: classes.join(" "),
     href: href,
-    "aria-disabled": disabled ? "true" : undefined,
     ...rest
   }, inner);
 }
@@ -887,10 +898,15 @@ function Input({
   size = "md",
   className,
   style,
+  id: explicitId,
+  "aria-invalid": ariaInvalid,
+  "aria-describedby": ariaDescribedBy,
   ...rest
 }) {
-  const id = rest.id ?? React.useId();
+  const generatedId = React.useId();
+  const id = explicitId ?? generatedId;
   const hintId = error || hint ? `${id}-message` : undefined;
+  const describedBy = [ariaDescribedBy, hintId].filter(Boolean).join(" ") || undefined;
   const s = SIZES.includes(size) ? size : "md";
   const classes = ["sl-field", `sl-field--${s}`];
   if (error) classes.push("sl-field--invalid");
@@ -908,8 +924,8 @@ function Input({
     className: "sl-field__input",
     id: id,
     ...rest,
-    "aria-invalid": error ? true : undefined,
-    "aria-describedby": hintId
+    "aria-invalid": error ? true : ariaInvalid,
+    "aria-describedby": describedBy
   }), suffix && /*#__PURE__*/React.createElement("span", {
     className: "sl-field__suffix"
   }, suffix)), (error || hint) && /*#__PURE__*/React.createElement("span", {
@@ -979,9 +995,11 @@ function Select({
   size = "md",
   className,
   style,
+  id: explicitId,
   ...rest
 }) {
-  const id = rest.id ?? React.useId();
+  const generatedId = React.useId();
+  const id = explicitId ?? generatedId;
   const s = SIZES.includes(size) ? size : "md";
   const classes = ["sl-field", `sl-field--${s}`];
   if (className) classes.push(className);
@@ -1208,48 +1226,96 @@ __ds_scope.SectionMarker=SectionMarker;__ds_ns.SectionMarker=SectionMarker;
 try { (() => {
 "use client";
 
-/* Numbered tabs — 01 / 02 / 03. Active tab is carbon-underlined, mono caps. */
 function Tabs({
   tabs = [],
   value,
   defaultValue,
   onChange,
   numbered = true,
+  renderPanel,
   className,
   style,
+  "aria-label": ariaLabel,
+  "aria-labelledby": ariaLabelledBy,
   ...rest
 }) {
-  const first = typeof tabs[0] === "string" ? tabs[0] : tabs[0] && tabs[0].value;
-  const [inner, setInner] = React.useState(defaultValue || first);
-  const sel = value === undefined ? inner : value;
+  const id = React.useId();
+  const items = tabs.map(tab => typeof tab === "string" ? {
+    value: tab,
+    label: tab
+  } : tab);
+  const [inner, setInner] = React.useState(defaultValue ?? items[0]?.value);
+  const [focused, setFocused] = React.useState();
+  const selected = value === undefined ? inner : value;
+  const active = items.some(tab => tab.value === selected) ? selected : items[0]?.value;
+  const tabbable = items.some(tab => tab.value === focused) ? focused : active;
   const classes = ["sl-tabs"];
   if (className) classes.push(className);
-  return /*#__PURE__*/React.createElement("div", {
-    className: classes.join(" "),
+  function handleKeyDown(event) {
+    const buttons = Array.from(event.currentTarget.children);
+    const index = buttons.indexOf(event.target);
+    if (index < 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    let next;
+    switch (event.key) {
+      case "ArrowRight":
+        next = (index + 1) % buttons.length;
+        break;
+      case "ArrowLeft":
+        next = (index + buttons.length - 1) % buttons.length;
+        break;
+      case "Home":
+        next = 0;
+        break;
+      case "End":
+        next = buttons.length - 1;
+        break;
+      default:
+        return;
+    }
+    event.preventDefault();
+    buttons[next].focus();
+  }
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
     ...rest,
-    role: "tablist"
-  }, tabs.map((t, i) => {
-    const v = typeof t === "string" ? t : t.value;
-    const l = typeof t === "string" ? t : t.label;
-    const on = sel === v;
-    const tabClasses = ["sl-tab"];
-    if (on) tabClasses.push("sl-tab--active");
+    className: classes.join(" "),
+    role: renderPanel ? "tablist" : "group",
+    "aria-label": ariaLabel,
+    "aria-labelledby": ariaLabelledBy,
+    onKeyDown: renderPanel ? handleKeyDown : undefined,
+    onBlur: event => {
+      if (!event.currentTarget.contains(event.relatedTarget)) setFocused(undefined);
+    }
+  }, items.map((tab, index) => {
+    const on = active === tab.value;
     return /*#__PURE__*/React.createElement("button", {
-      key: v,
-      role: "tab",
-      "aria-selected": on,
-      className: tabClasses.join(" "),
+      key: tab.value,
+      id: `${id}-tab-${index}`,
+      role: renderPanel ? "tab" : undefined,
+      "aria-selected": renderPanel ? on : undefined,
+      "aria-pressed": renderPanel ? undefined : on,
+      "aria-controls": renderPanel ? `${id}-panel-${index}` : undefined,
+      tabIndex: renderPanel ? tabbable === tab.value ? 0 : -1 : undefined,
+      className: on ? "sl-tab sl-tab--active" : "sl-tab",
       type: "button",
+      onFocus: () => setFocused(tab.value),
       onClick: () => {
-        if (value === undefined) setInner(v);
-        onChange && onChange(v);
+        if (value === undefined) setInner(tab.value);
+        onChange?.(tab.value);
       }
     }, numbered && /*#__PURE__*/React.createElement("span", {
-      className: "sl-tab__number"
-    }, String(i + 1).padStart(2, "0")), /*#__PURE__*/React.createElement("span", {
+      className: "sl-tab__number",
+      "aria-hidden": "true"
+    }, String(index + 1).padStart(2, "0")), /*#__PURE__*/React.createElement("span", {
       className: "sl-tab__label"
-    }, l));
-  }));
+    }, tab.label));
+  })), renderPanel && items.map((tab, index) => /*#__PURE__*/React.createElement("div", {
+    key: tab.value,
+    id: `${id}-panel-${index}`,
+    role: "tabpanel",
+    "aria-labelledby": `${id}-tab-${index}`,
+    hidden: active !== tab.value,
+    tabIndex: 0
+  }, renderPanel(tab.value))));
 }
 __ds_scope.Tabs=Tabs;__ds_ns.Tabs=Tabs;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/navigation/Tabs.jsx",error:String(e.message||e)});}

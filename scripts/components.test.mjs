@@ -99,10 +99,17 @@ test("Button: href renders one anchor, as renders the given element", async () =
   assert.match(render(Button, { as: "div", href: "/docs" }), /^<div class="sl-button [^"]*" href="\/docs">/);
 });
 
-test("Button: className is appended, a disabled link is aria-disabled, icons are wrapped", async () => {
+test("Button: className is appended, disabled link variants render native disabled buttons, icons are wrapped", async () => {
   const Button = await load("Button");
   assert.match(render(Button, { className: "hero-cta" }), /class="sl-button sl-button--primary sl-button--md hero-cta"/);
-  assert.match(render(Button, { href: "/x", disabled: true }), /aria-disabled="true"/);
+  function RouterLink() {
+    throw new Error("A disabled Button must not render its router link");
+  }
+  for (const as of [undefined, RouterLink]) {
+    const html = render(Button, { as, href: "/x", disabled: true, "aria-label": "Settings" });
+    assert.match(html, /^<button[^>]*type="button" disabled="" aria-label="Settings"/);
+    assert.doesNotMatch(html, /href=/);
+  }
   assert.match(render(Button, { disabled: true }), /<button[^>]*disabled=""/);
   assert.match(render(Button, { iconLeft: h("i"), children: "Go" }), /<span class="sl-button__icon"><i><\/i><\/span>Go/);
   assert.match(css, /\.sl-button--primary:hover/);
@@ -155,6 +162,10 @@ test("Input: label is tied to the input, hint and error are described", async ()
   assert.match(render(Input, { label: "Endpoint", error: "Unreachable" }), /sl-field--invalid/);
   assert.match(render(Input, { label: "Endpoint", error: "Unreachable" }), /aria-invalid="true"/);
   assert.match(render(Input, { label: "E", size: "sm" }), /sl-field--sm/);
+  const external = { id: "endpoint", "aria-describedby": "help details", "aria-invalid": "grammar" };
+  assert.match(render(Input, external), /aria-invalid="grammar" aria-describedby="help details"/);
+  assert.match(render(Input, { ...external, hint: "Hint" }), /aria-invalid="grammar" aria-describedby="help details endpoint-message"/);
+  assert.match(render(Input, { ...external, error: "Bad endpoint" }), /aria-invalid="true" aria-describedby="help details endpoint-message"/);
   assert.match(css, /\.sl-field__control:focus-within/);
 });
 
@@ -168,11 +179,24 @@ test("Select: native select with caller options and a CSS chevron", async () => 
 
 test("Tabs: tablist semantics, active class, client directive", async () => {
   const Tabs = await load("Tabs");
-  const html = render(Tabs, { tabs: ["Production", { value: "lab", label: "Laboratory" }], defaultValue: "lab" });
-  assert.match(html, /^<div class="sl-tabs" role="tablist">/);
+  const html = render(Tabs, {
+    tabs: ["Production", { value: "lab", label: "Laboratory" }],
+    defaultValue: "lab",
+    "aria-label": "Environment",
+    renderPanel: (value) => value,
+  });
+  assert.match(html, /^<div class="sl-tabs" role="tablist" aria-label="Environment">/);
   assert.match(html, /<button[^>]*role="tab"[^>]*aria-selected="true"[^>]*class="sl-tab sl-tab--active"/);
-  assert.match(html, /<span class="sl-tab__number">02<\/span><span class="sl-tab__label">Laboratory<\/span>/);
-  assert.doesNotMatch(render(Tabs, { tabs: ["A"], value: "A", numbered: false }), /sl-tab__number/);
+  assert.match(html, /<span class="sl-tab__number" aria-hidden="true">02<\/span><span class="sl-tab__label">Laboratory<\/span>/);
+  const selector = render(Tabs, { tabs: ["A"], value: "A", numbered: false });
+  assert.match(selector, /role="group"/);
+  assert.match(selector, /aria-pressed="true"/);
+  assert.doesNotMatch(selector, /sl-tab__number|role="tab"/);
+  const active = /<button id="([^"]+)" role="tab" aria-selected="true" aria-controls="([^"]+)" tabindex="0"/.exec(html);
+  assert.ok(active);
+  assert.ok(html.includes(`<div id="${active[2]}" role="tabpanel" aria-labelledby="${active[1]}" tabindex="0">lab</div>`));
+  assert.match(html, /role="tab" aria-selected="false"[^>]*tabindex="-1"/);
+  assert.match(html, /role="tabpanel"[^>]*hidden=""/);
   const source = readFileSync(path.join(dist, "components", "Tabs.mjs"), "utf8");
   assert.match(source, /^["']use client["'];/);
 });

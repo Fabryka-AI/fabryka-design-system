@@ -1,3 +1,5 @@
+import type * as React from "react";
+
 /** Radio group with square markers (no circles outside status LEDs). */
 export interface RadioProps {
   name: string;
@@ -9,4 +11,4 @@ export interface RadioProps {
   disabled?: boolean;
   className?: string;
 }
-export function Radio(props: RadioProps): JSX.Element;
+export function Radio(props: RadioProps): React.JSX.Element;

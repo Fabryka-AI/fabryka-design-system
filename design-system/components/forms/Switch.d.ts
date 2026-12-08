@@ -1,3 +1,5 @@
+import type * as React from "react";
+
 /** Industrial rocker switch. Square travel, no bounce. */
 export interface SwitchProps {
   checked?: boolean;
@@ -8,4 +10,4 @@ export interface SwitchProps {
   disabled?: boolean;
   className?: string;
 }
-export function Switch(props: SwitchProps): JSX.Element;
+export function Switch(props: SwitchProps): React.JSX.Element;

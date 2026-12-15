@@ -236,6 +236,8 @@ test("PromoBand: a section labelled by its heading, with optional kicker, decora
   assert.match(render(PromoBand, { title: "X", headingLevel: 7 }), /<h2 /);
   assert.match(css, /\.sl-promo-band__body\s*\{[^}]*flex:\s*1 1 var\(--col-min-field\)/);
   assert.match(css, /\.sl-promo-band__actions\s*\{[^}]*flex:\s*0 1 auto/, "actions shrink and wrap on narrow screens");
+  const promoCss = css.slice(css.indexOf(".sl-promo-band"));
+  assert.doesNotMatch(promoCss.slice(0, promoCss.indexOf(".sl-promo-band__actions")), /\bfill\s*:/, "the icon keeps its own paint, so outline icons are not filled");
 });
 
 test("exactly the thirteen core, forms and navigation components ship", () => {

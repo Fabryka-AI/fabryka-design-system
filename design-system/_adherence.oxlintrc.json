@@ -134,6 +134,10 @@
         "message": "<ProductionPlate> tone must be one of 'paper' | 'carbon'."
       },
       {
+        "selector": "JSXOpeningElement[name.name='PromoBand'] > JSXAttribute > JSXIdentifier[name!=/^(?:kicker|title|icon|actions|headingLevel|style|key|ref|className|style|children)$/]",
+        "message": "<PromoBand> doesn't accept that prop. Declared props: kicker, title, icon, actions, headingLevel."
+      },
+      {
         "selector": "JSXOpeningElement[name.name='Radio'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|options|value|defaultValue|onChange|direction|disabled|style|key|ref|className|style|children)$/]",
         "message": "<Radio> doesn't accept that prop. Declared props: name, options, value, defaultValue, onChange, direction, disabled, style."
       },
@@ -258,6 +262,9 @@
         "replaces": []
       },
       "ProductionPlate": {
+        "replaces": []
+      },
+      "PromoBand": {
         "replaces": []
       },
       "Radio": {

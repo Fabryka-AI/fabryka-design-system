@@ -24,7 +24,6 @@
 .sl-promo-band__icon svg {
   inline-size: var(--icon-md);
   block-size: var(--icon-md);
-  fill: currentColor;
 }
 
 /* The body grows; below its minimum width the actions wrap onto their own line. */

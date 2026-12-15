@@ -1,6 +1,6 @@
 # @fabryka-ai/design-system
 
-The Fabryka AI design system: production CSS design tokens, twelve class-based
+The Fabryka AI design system: production CSS design tokens, thirteen class-based
 React components and the official brand asset SVGs behind
 [fabryka.ai](https://fabryka.ai). It ships three exports: tokens
 (`tokens.css` / `tokens.scoped.css`), components (`components.css` and
@@ -22,7 +22,7 @@ brand SVGs:
 - `@fabryka-ai/design-system/tokens.scoped.css` — the same tokens scoped under
   `[data-fabryka-ds]`, for a page that cannot own `:root`. Import one or the
   other, never both.
-- `@fabryka-ai/design-system/components.css` — the styles for the twelve
+- `@fabryka-ai/design-system/components.css` — the styles for the thirteen
   components. Import after `tokens.css`.
 - `@fabryka-ai/design-system/components/<Name>` — a component module, e.g.
   `components/Button` (see [Components](#components)).
@@ -41,7 +41,7 @@ palette names are compatibility aliases.
 
 ## Components
 
-Twelve React components render class names only — no `style` attributes, no `<style>`
+Thirteen React components render class names only — no `style` attributes, no `<style>`
 elements, no external requests — so they work under a nonce Content Security Policy.
 
 ```css
@@ -65,7 +65,7 @@ always supplied by the application.
 ```bash
 npm run build:tokens     # regenerate dist/tokens.css and dist/tokens.scoped.css
 npm run test:tokens      # node:test — build, hygiene and contrast gates
-npm run build:components # compile the twelve components and regenerate dist/components.css
+npm run build:components # compile the thirteen components and regenerate dist/components.css
 npm run test:types       # TypeScript checks of public component imports
 npm run test:components  # node:test — rendering, exports map and hygiene gates
 npm run sync:manifest    # regenerate design-system/_ds_manifest.json and _adherence.oxlintrc.json

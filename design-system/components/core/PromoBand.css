@@ -1,0 +1,70 @@
+/* Full-width promotional band on a sunken surface. The caller positions it; styling lives in this file. */
+.sl-promo-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5) var(--space-6);
+  padding-block: var(--section-pad-y);
+  border-block: var(--border);
+  background: var(--surface-sunken);
+  color: var(--text-body);
+}
+
+.sl-promo-band__icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: var(--control-h-lg);
+  block-size: var(--control-h-lg);
+  border: var(--border);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.sl-promo-band__icon svg {
+  inline-size: var(--icon-md);
+  block-size: var(--icon-md);
+  fill: currentColor;
+}
+
+/* The body grows; below its minimum width the actions wrap onto their own line. */
+.sl-promo-band__body {
+  flex: 1 1 var(--col-min-field);
+}
+
+.sl-promo-band__kicker {
+  margin: 0 0 var(--space-2);
+  color: var(--text-secondary);
+  font-family: var(--family-mono);
+  font-size: var(--size-label);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-label);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+}
+
+.sl-promo-band__title {
+  margin: 0;
+  font-family: var(--family-sans);
+  font-size: var(--size-heading);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-card-title);
+  letter-spacing: var(--track-heading);
+}
+
+.sl-promo-band__text {
+  max-inline-size: var(--measure-prose);
+  margin-top: var(--space-2);
+  color: var(--text-secondary);
+  font-size: var(--size-body-compact);
+}
+
+.sl-promo-band__text > :first-child { margin-top: 0; }
+.sl-promo-band__text > :last-child { margin-bottom: 0; }
+
+.sl-promo-band__actions {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: var(--actions-gap);
+}

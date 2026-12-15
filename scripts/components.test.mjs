@@ -28,6 +28,7 @@ const SAMPLES = {
   Switch: [{ label: "Autosave", defaultChecked: true }, { checked: false, onChange: () => {} }],
   Tabs: [{ tabs: ["Production", { value: "lab", label: "Laboratory" }], defaultValue: "lab" }, { tabs: ["A"], value: "A", numbered: false }],
   SectionMarker: [{ title: "Measurement" }, { number: "02", title: "Production", meta: "Warsaw", rule: "hair", className: "spine" }],
+  PromoBand: [{ title: "Meet the community", children: "Text" }, { kicker: "Community", title: "Meet", icon: h("svg"), actions: h("a", { href: "/x" }, "Join"), headingLevel: 3, className: "band", children: "Text" }],
 };
 
 test("components.css uses tokens only and loads nothing", () => {
@@ -224,8 +225,21 @@ test("Checkbox, Radio and Switch render native inputs with their state", async (
   assert.match(css, /\.sl-radio__input:focus-visible/);
 });
 
-test("exactly the twelve core, forms and navigation components ship", () => {
-  assert.deepEqual(SHIPPED.map(([, name]) => name), ["Button", "IconButton", "Card", "Tag", "StatusBadge", "Input", "Select", "Checkbox", "Radio", "Switch", "Tabs", "SectionMarker"]);
+test("PromoBand: a section labelled by its heading, with optional kicker, decorative icon and actions", async () => {
+  const PromoBand = await load("PromoBand");
+  const full = render(PromoBand, { kicker: "Community", title: "Meet", icon: h("svg"), actions: h("a", { href: "/x" }, "Join"), headingLevel: 3, className: "band", children: "Text" });
+  const id = /aria-labelledby="([^"]+)"/.exec(full)[1];
+  assert.equal(full, `<section class="sl-promo-band band" aria-labelledby="${id}"><span class="sl-promo-band__icon" aria-hidden="true"><svg></svg></span><div class="sl-promo-band__body"><p class="sl-promo-band__kicker">Community</p><h3 id="${id}" class="sl-promo-band__title">Meet</h3><div class="sl-promo-band__text">Text</div></div><div class="sl-promo-band__actions"><a href="/x">Join</a></div></section>`);
+  const bare = render(PromoBand, { title: "Meet", children: "Text" });
+  const bareId = /aria-labelledby="([^"]+)"/.exec(bare)[1];
+  assert.equal(bare, `<section class="sl-promo-band" aria-labelledby="${bareId}"><div class="sl-promo-band__body"><h2 id="${bareId}" class="sl-promo-band__title">Meet</h2><div class="sl-promo-band__text">Text</div></div></section>`);
+  assert.match(render(PromoBand, { title: "X", headingLevel: 7 }), /<h2 /);
+  assert.match(css, /\.sl-promo-band__body\s*\{[^}]*flex:\s*1 1 var\(--col-min-field\)/);
+  assert.match(css, /\.sl-promo-band__actions\s*\{[^}]*flex:\s*none/);
+});
+
+test("exactly the thirteen core, forms and navigation components ship", () => {
+  assert.deepEqual(SHIPPED.map(([, name]) => name), ["Button", "IconButton", "Card", "Tag", "StatusBadge", "PromoBand", "Input", "Select", "Checkbox", "Radio", "Switch", "Tabs", "SectionMarker"]);
   assert.deepEqual(Object.keys(SAMPLES).sort(), SHIPPED.map(([, name]) => name).sort());
 });
 

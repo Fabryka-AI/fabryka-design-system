@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"c8a5a996de48","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"67ab16fdfb7e","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"8078eb9d25db","components/forms/Input.jsx":"2acda3bc49e6","components/forms/Radio.jsx":"ddcd69755952","components/forms/Select.jsx":"301a82470192","components/forms/Switch.jsx":"2508a525a201","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"2dd355299d73","components/navigation/Tabs.jsx":"d24ad2ffd351","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"FabrykaDesignSystem_ec938d","components":[{"name":"Button","sourcePath":"components/core/Button.jsx"},{"name":"Card","sourcePath":"components/core/Card.jsx"},{"name":"IconButton","sourcePath":"components/core/IconButton.jsx"},{"name":"StatusBadge","sourcePath":"components/core/StatusBadge.jsx"},{"name":"PromoBand","sourcePath":"components/core/PromoBand.jsx"},{"name":"Tag","sourcePath":"components/core/Tag.jsx"},{"name":"FigureFrame","sourcePath":"components/factory/FigureFrame.jsx"},{"name":"MachineLog","sourcePath":"components/factory/MachineLog.jsx"},{"name":"MetricReadout","sourcePath":"components/factory/MetricReadout.jsx"},{"name":"ProductionPlate","sourcePath":"components/factory/ProductionPlate.jsx"},{"name":"SpecTable","sourcePath":"components/factory/SpecTable.jsx"},{"name":"TestStamp","sourcePath":"components/factory/TestStamp.jsx"},{"name":"Dialog","sourcePath":"components/feedback/Dialog.jsx"},{"name":"Tooltip","sourcePath":"components/feedback/Tooltip.jsx"},{"name":"Checkbox","sourcePath":"components/forms/Checkbox.jsx"},{"name":"Input","sourcePath":"components/forms/Input.jsx"},{"name":"Radio","sourcePath":"components/forms/Radio.jsx"},{"name":"Select","sourcePath":"components/forms/Select.jsx"},{"name":"Switch","sourcePath":"components/forms/Switch.jsx"},{"name":"Icon","sourcePath":"components/identity/Icon.jsx"},{"name":"Wordmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"Fmark","sourcePath":"components/identity/Wordmark.jsx"},{"name":"SectionMarker","sourcePath":"components/navigation/SectionMarker.jsx"},{"name":"Tabs","sourcePath":"components/navigation/Tabs.jsx"}],"sourceHashes":{"components/core/Button.jsx":"c8a5a996de48","components/core/Card.jsx":"33e9d489c5a9","components/core/IconButton.jsx":"67ab16fdfb7e","components/core/StatusBadge.jsx":"f3836aa4dc1c","components/core/PromoBand.jsx":"d0c154b1ade4","components/core/Tag.jsx":"259b741127a8","components/factory/FigureFrame.jsx":"533dd88b9a60","components/factory/MachineLog.jsx":"8923d564866b","components/factory/MetricReadout.jsx":"595557abdeb9","components/factory/ProductionPlate.jsx":"5ba81933b6be","components/factory/SpecTable.jsx":"80c3a66d1d16","components/factory/TestStamp.jsx":"174de6ddfc71","components/feedback/Dialog.jsx":"efa21c822fdc","components/feedback/Tooltip.jsx":"7f808acc02d6","components/forms/Checkbox.jsx":"8078eb9d25db","components/forms/Input.jsx":"2acda3bc49e6","components/forms/Radio.jsx":"ddcd69755952","components/forms/Select.jsx":"301a82470192","components/forms/Switch.jsx":"2508a525a201","components/identity/Icon.jsx":"298295f687f0","components/identity/Wordmark.jsx":"679806ce6025","components/navigation/SectionMarker.jsx":"2dd355299d73","components/navigation/Tabs.jsx":"d24ad2ffd351","ui_kits/codesota/Leaderboard.jsx":"7d34bad9f57c","ui_kits/website/Chrome.jsx":"36ee1703f86e","ui_kits/website/Home.jsx":"e8bbe5ced97e","ui_kits/website/Pages.jsx":"bff75b588242","ui_kits/website/_archive/Home.v1.jsx":"eceb9b574063","ui_kits/website/doc-page.js":"f52ae9c02fca"},"inlinedExternals":[],"unexposedExports":[]} */
 (()=>{const __ds_ns=(window.FabrykaDesignSystem_ec938d=window.FabrykaDesignSystem_ec938d||{});const __ds_scope={};__ds_ns.__errors=[];
 // components/core/Button.jsx
 try { (() => {
@@ -160,6 +160,49 @@ function StatusBadge({
 }
 __ds_scope.StatusBadge=StatusBadge;__ds_ns.StatusBadge=StatusBadge;
 })(); } catch(e){__ds_ns.__errors.push({path:"components/core/StatusBadge.jsx",error:String(e.message||e)});}
+
+// components/core/PromoBand.jsx
+try { (() => {
+const LEVELS = [2, 3, 4, 5, 6];
+
+/* Full-width promotional band: kicker, heading, short text and actions. Styling lives in PromoBand.css. */
+function PromoBand({
+  kicker,
+  title,
+  icon,
+  actions,
+  headingLevel = 2,
+  className,
+  children,
+  style,
+  ...rest
+}) {
+  const id = React.useId();
+  const Heading = `h${LEVELS.includes(headingLevel) ? headingLevel : 2}`;
+  const classes = ["sl-promo-band"];
+  if (className) classes.push(className);
+  return /*#__PURE__*/React.createElement("section", {
+    className: classes.join(" "),
+    "aria-labelledby": id,
+    ...rest
+  }, icon && /*#__PURE__*/React.createElement("span", {
+    className: "sl-promo-band__icon",
+    "aria-hidden": "true"
+  }, icon), /*#__PURE__*/React.createElement("div", {
+    className: "sl-promo-band__body"
+  }, kicker && /*#__PURE__*/React.createElement("p", {
+    className: "sl-promo-band__kicker"
+  }, kicker), /*#__PURE__*/React.createElement(Heading, {
+    id: id,
+    className: "sl-promo-band__title"
+  }, title), children && /*#__PURE__*/React.createElement("div", {
+    className: "sl-promo-band__text"
+  }, children)), actions && /*#__PURE__*/React.createElement("div", {
+    className: "sl-promo-band__actions"
+  }, actions));
+}
+__ds_scope.PromoBand=PromoBand;__ds_ns.PromoBand=PromoBand;
+})(); } catch(e){__ds_ns.__errors.push({path:"components/core/PromoBand.jsx",error:String(e.message||e)});}
 
 // components/core/Tag.jsx
 try { (() => {

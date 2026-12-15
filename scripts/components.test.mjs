@@ -235,7 +235,7 @@ test("PromoBand: a section labelled by its heading, with optional kicker, decora
   assert.equal(bare, `<section class="sl-promo-band" aria-labelledby="${bareId}"><div class="sl-promo-band__body"><h2 id="${bareId}" class="sl-promo-band__title">Meet</h2><div class="sl-promo-band__text">Text</div></div></section>`);
   assert.match(render(PromoBand, { title: "X", headingLevel: 7 }), /<h2 /);
   assert.match(css, /\.sl-promo-band__body\s*\{[^}]*flex:\s*1 1 var\(--col-min-field\)/);
-  assert.match(css, /\.sl-promo-band__actions\s*\{[^}]*flex:\s*none/);
+  assert.match(css, /\.sl-promo-band__actions\s*\{[^}]*flex:\s*0 1 auto/, "actions shrink and wrap on narrow screens");
 });
 
 test("exactly the thirteen core, forms and navigation components ship", () => {

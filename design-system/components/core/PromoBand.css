@@ -64,7 +64,7 @@
 
 .sl-promo-band__actions {
   display: flex;
-  flex: none;
+  flex: 0 1 auto;
   flex-wrap: wrap;
   gap: var(--actions-gap);
 }

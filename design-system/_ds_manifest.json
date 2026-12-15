@@ -18,6 +18,10 @@
       "sourcePath": "components/core/StatusBadge.jsx"
     },
     {
+      "name": "PromoBand",
+      "sourcePath": "components/core/PromoBand.jsx"
+    },
+    {
       "name": "Tag",
       "sourcePath": "components/core/Tag.jsx"
     },
@@ -2499,6 +2503,24 @@
     {
       "name": "--icon-swatch",
       "value": "10px",
+      "kind": "spacing",
+      "definedIn": "tokens/spacing.css"
+    },
+    {
+      "name": "--icon-xs",
+      "value": "12px",
+      "kind": "spacing",
+      "definedIn": "tokens/spacing.css"
+    },
+    {
+      "name": "--icon-sm",
+      "value": "16px",
+      "kind": "spacing",
+      "definedIn": "tokens/spacing.css"
+    },
+    {
+      "name": "--icon-md",
+      "value": "24px",
       "kind": "spacing",
       "definedIn": "tokens/spacing.css"
     },

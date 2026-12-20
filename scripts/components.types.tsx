@@ -1,6 +1,7 @@
 import { Button } from "@fabryka-ai/design-system/components/Button";
 import { Card } from "@fabryka-ai/design-system/components/Card";
 import { Checkbox } from "@fabryka-ai/design-system/components/Checkbox";
+import { PromoBand } from "@fabryka-ai/design-system/components/PromoBand";
 import { IconButton } from "@fabryka-ai/design-system/components/IconButton";
 import { Input } from "@fabryka-ai/design-system/components/Input";
 import { Radio } from "@fabryka-ai/design-system/components/Radio";
@@ -14,6 +15,7 @@ import { Tag } from "@fabryka-ai/design-system/components/Tag";
 export const components = (
   <Card label="Controls">
     <SectionMarker title="Controls" />
+    <PromoBand kicker="Community" title="Meet" icon={<svg aria-hidden="true" />} actions={<a href="/x">Join</a>} headingLevel={3}>Text</PromoBand>
     <Button href="/settings" disabled>Settings</Button>
     <IconButton icon={<svg />} label="Copy" />
     <Tag>Test</Tag>

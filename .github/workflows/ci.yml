@@ -9,9 +9,16 @@ permissions:
   contents: read
 
 jobs:
+  superci:
+    uses: supercorp-ai/superci/.github/workflows/route.yml@v0
+    with:
+      jobs: |
+        build: superci/provider=modal
+        component-types: { runs-on: superci/provider=modal, count: 2 }
   build:
     name: build, test, check, pack
-    runs-on: ubuntu-latest
+    needs: superci
+    runs-on: ${{ fromJSON(needs.superci.outputs.runs-on).build }}
     steps:
       - uses: actions/checkout@v4
 
@@ -42,7 +49,8 @@ jobs:
 
   component-types:
     name: Component types (React ${{ matrix.react }})
-    runs-on: ubuntu-latest
+    needs: superci
+    runs-on: ${{ fromJSON(needs.superci.outputs.runs-on)['component-types'][strategy.job-index] }}
     strategy:
       matrix:
         react: [18, 19]

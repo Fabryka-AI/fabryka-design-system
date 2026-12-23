@@ -14,15 +14,9 @@ concurrency:
   group: release-${{ github.ref }}
 
 jobs:
-  superci:
-    uses: supercorp-ai/superci/.github/workflows/route.yml@v0
-    with:
-      jobs: |
-        release: superci/queue=github-only/image=ubuntu24
   release:
     name: version or publish with provenance
-    needs: superci
-    runs-on: ${{ fromJSON(needs.superci.outputs.runs-on).release }}
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 

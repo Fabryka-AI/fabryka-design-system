@@ -13,8 +13,8 @@ jobs:
     uses: supercorp-ai/superci/.github/workflows/route.yml@v0
     with:
       jobs: |
-        build: superci/provider=modal
-        component-types: { runs-on: superci/provider=modal, count: 2 }
+        build: superci/queue=without-docker/image=ubuntu24
+        component-types: { runs-on: superci/queue=without-docker/image=ubuntu24, count: 2 }
   build:
     name: build, test, check, pack
     needs: superci
